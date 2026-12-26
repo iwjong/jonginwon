@@ -1896,6 +1896,11 @@ body.body-main {
   padding-block: calc(var(--frame-width) * .22);
 }
 
+/* Match the height of the landscape boards beside the standby animations. */
+.main-project-img-item.standby-animation {
+  background-size: 52% auto;
+}
+
 body.body-main .section-about-img-wrapper,
 body.body-main .footer-project-container,
 body.body-main .main-project-img-wrapper {
