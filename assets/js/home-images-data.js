@@ -13,6 +13,40 @@
                 "link": "projects/26-threadframe/index.html",
             }],
             [{
+                "image": "projects/25-alphavator/alphavator-01.png",
+                "link": "projects/25-alphavator/index.html",
+            }, {
+                "image": "projects/25-alphavator/alphavator-03.png",
+                "link": "projects/25-alphavator/index.html",
+            }, {
+                "image": "projects/25-alphavator/alphavator-04.png",
+                "link": "projects/25-alphavator/index.html",
+            }, {
+                "image": "projects/25-alphavator/alphavator-05.png",
+                "link": "projects/25-alphavator/index.html",
+            }, {
+                "image": "projects/25-alphavator/alphavator-06.png",
+                "link": "projects/25-alphavator/index.html",
+            }, {
+                "image": "projects/25-alphavator/alphavator-07.png",
+                "link": "projects/25-alphavator/index.html",
+            }, {
+                "image": "projects/25-alphavator/alphavator-08.png",
+                "link": "projects/25-alphavator/index.html",
+            }, {
+                "image": "projects/25-alphavator/alphavator-09.png",
+                "link": "projects/25-alphavator/index.html",
+            }, {
+                "image": "projects/25-alphavator/alphavator-10.png",
+                "link": "projects/25-alphavator/index.html",
+            }, {
+                "image": "projects/25-alphavator/alphavator-11.png",
+                "link": "projects/25-alphavator/index.html",
+            }, {
+                "image": "projects/25-alphavator/alphavator-12.png",
+                "link": "projects/25-alphavator/index.html",
+            }],
+            [{
                 "image": "projects/25-telfair-childrens-art-museum-maritime/fd-tcam-maritime-00.jpg",
                 "link": "projects/25-telfair-childrens-art-museum-maritime/index.html",
             }, {

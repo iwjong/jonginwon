@@ -1,6 +1,7 @@
 jQuery(document).ready(function(){
   var $slidesContainer = jQuery('.slides-project-container');
   var $slideGrouping = $slidesContainer.find('.slides-project-grouping').first();
+  var $originalLink = $slidesContainer.find('[data-gallery-original]');
   var $slideImage = jQuery();
   var $slidePrev = jQuery();
   var $slideMain = jQuery();
@@ -9,7 +10,6 @@ jQuery(document).ready(function(){
   var galleryItems = [];
   var currentSlideIndex = 0;
   var aboutBackLinkStorageKey = 'inwon:last-project-page';
-  var footerTopButtonHtml = '<button type="button" class="footer-scroll-top" aria-label="Back to top"><span class="footer-scroll-top-arrow" aria-hidden="true">↑</span><span class="footer-scroll-top-label">Top</span></button>';
   var footerYearStart = 1996;
   var imageAspectSelector = [
     '.section-about-img-item',
@@ -149,7 +149,8 @@ jQuery(document).ready(function(){
       return;
     }
 
-    $slidesContainer.addClass('slides-project-container-vertical');
+    $slidesContainer.addClass('slides-project-container-vertical')
+      .attr({ role: 'dialog', 'aria-modal': 'true', 'aria-label': 'Project gallery' });
 
     $existingSlide = $slideGrouping.find('.slides-project-img-item').first();
 
@@ -159,16 +160,16 @@ jQuery(document).ready(function(){
     }
 
     $existingSlide
-      .attr('data-gallery-role', 'main')
+      .attr({ 'data-gallery-role': 'main', role: 'button', tabindex: '0' })
       .addClass('slides-project-img-item-main')
       .removeClass('slides-project-img-item-prev slides-project-img-item-next');
 
     if (!$slideGrouping.find('[data-gallery-role="prev"]').length) {
-      $existingSlide.before('<div class="slides-project-img-item slides-project-img-item-prev" data-gallery-role="prev"></div>');
+      $existingSlide.before('<button type="button" class="slides-project-img-item slides-project-img-item-prev" data-gallery-role="prev"></button>');
     }
 
     if (!$slideGrouping.find('[data-gallery-role="next"]').length) {
-      $existingSlide.after('<div class="slides-project-img-item slides-project-img-item-next" data-gallery-role="next"></div>');
+      $existingSlide.after('<button type="button" class="slides-project-img-item slides-project-img-item-next" data-gallery-role="next"></button>');
     }
 
     $slidePrev = $slideGrouping.find('[data-gallery-role="prev"]').first();
@@ -195,7 +196,11 @@ jQuery(document).ready(function(){
     $slideMain
       .css('background-image', galleryItems[currentSlideIndex].imageUrl)
       .attr('data-index', currentSlideIndex)
-      .attr('aria-label', 'Selected image ' + (currentSlideIndex + 1) + ' of ' + itemCount);
+      .attr('aria-label', 'Close gallery, image ' + (currentSlideIndex + 1) + ' of ' + itemCount);
+
+    if ($originalLink.length) {
+      $originalLink.attr('href', extractBackgroundImageUrl(galleryItems[currentSlideIndex].element));
+    }
 
     if ($slidePrev.length) {
       $slidePrev
@@ -234,6 +239,8 @@ jQuery(document).ready(function(){
     jQuery('body').addClass('is-gallery-open');
     window.scrollTo(0, 48);
     $mainProjectContainer.addClass('main-project-container-hidden');
+    $mainProjectContainer.add('.nav-container-images').attr('inert', '');
+    $slideMain[0].focus({ preventScroll: true });
   }
 
   function closeGallery() {
@@ -247,9 +254,11 @@ jQuery(document).ready(function(){
 
     jQuery('body').removeClass('is-gallery-open');
     $mainProjectContainer.removeClass('main-project-container-hidden');
+    $mainProjectContainer.add('.nav-container-images').removeAttr('inert');
     $slidesContainer.css('display', 'none');
 
     if ($exitImage.length) {
+      $exitImage[0].focus({ preventScroll: true });
       window.scrollTo(0, Math.max(0, parseInt($exitImage.offset().top, 10) - getNavHeight()));
     }
   }
@@ -297,21 +306,12 @@ jQuery(document).ready(function(){
   }
 
   function initFooterMeta() {
-    var isHomePage = jQuery('body').hasClass('body-images');
-    var currentYear = new Date().getFullYear();
-    var footerYearText = footerYearStart + ' - ' + currentYear;
+    var footerYearText = footerYearStart + ' - ' + new Date().getFullYear();
 
-    jQuery('.footer-project-comment-container').each(function() {
-      var $container = jQuery(this);
-
-      $container.empty();
-
-      if (isHomePage) {
-        $container.append('<em>' + footerYearText + '</em>');
-      } else {
-        $container.append(footerTopButtonHtml);
-      }
-    });
+    jQuery('.body-images .footer-project-comment-container').html(
+      '<button type="button" class="footer-scroll-top" aria-label="' + footerYearText + ' — Back to top">' +
+        '<em>' + footerYearText + '</em></button>'
+    );
   }
 
   function extractBackgroundImageUrl(element) {
@@ -358,10 +358,12 @@ jQuery(document).ready(function(){
 
     imageLoader = new Image();
     imageLoader.onload = function() {
+      if (element.dataset.aspectSource !== imageUrl) return;
       setAspectClass(element, imageLoader.naturalHeight > imageLoader.naturalWidth);
       element.dataset.aspectReady = 'true';
     };
     imageLoader.onerror = function() {
+      if (element.dataset.aspectSource !== imageUrl) return;
       setAspectClass(element, false);
       element.dataset.aspectReady = 'error';
     };
@@ -401,8 +403,15 @@ jQuery(document).ready(function(){
     });
   }
 
-  getProjectImages().on('click', function() {
+  getProjectImages().attr({ role: 'button', tabindex: '0', 'aria-haspopup': 'dialog' }).on('click', function() {
     openGallery(this);
+  });
+
+  jQuery(document).on('keydown', '.main-project-img-item, .slides-project-img-item-main', function(e) {
+    if (e.key === 'Enter' || e.key === ' ') {
+      e.preventDefault();
+      if (!e.repeat) this.click();
+    }
   });
 
   $slidesContainer.on('click', '.slides-project-img-item', function(e) {
@@ -424,6 +433,8 @@ jQuery(document).ready(function(){
       showNextSlide();
       return;
     }
+
+    closeGallery();
   });
 
   $slidesContainer.on('click', function(e) {
@@ -431,7 +442,7 @@ jQuery(document).ready(function(){
       return;
     }
 
-    if (jQuery(e.target).closest('.slides-project-img-item').length) {
+    if (jQuery(e.target).closest('.slides-project-img-item, [data-gallery-original]').length) {
       return;
     }
 
@@ -492,6 +503,10 @@ jQuery(document).ready(function(){
 
   jQuery(document).on('click', '.footer-scroll-top', function(e) {
     e.preventDefault();
+    var homeLink = document.querySelector('.body-images .nav-menu-brand-wrapper');
+    if (homeLink) {
+      homeLink.focus({ preventScroll: true });
+    }
     scrollToTop();
   });
 

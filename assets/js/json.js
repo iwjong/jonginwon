@@ -11,7 +11,8 @@ jQuery(function() {
   var scrollTarget = null;
   var isRendering = false;
   var projectQueues = [];
-  var activeProjectIndexes = [];
+  var round = [];
+  var lastQueue = null;
 
   if (!$index.length || !Array.isArray(dataSource) || !dataSource.length) {
     return;
@@ -23,13 +24,6 @@ jQuery(function() {
     projectQueues = projectData.map(function(projectImages) {
       return shuffleArray(projectImages.slice());
     });
-    activeProjectIndexes = projectQueues
-      .map(function(_, index) {
-        return index;
-      })
-      .filter(function(index) {
-        return projectQueues[index].length > 0;
-      });
 
     lazyLoader = createLazyLoader();
     renderNextBatch();
@@ -91,7 +85,12 @@ jQuery(function() {
       feedObserver = new IntersectionObserver(function(entries) {
         entries.forEach(function(entry) {
           if (entry.isIntersecting) {
+            // A wider grid can leave the next batch within the loading range.
+            feedObserver.unobserve(entry.target);
             renderNextBatch();
+            if (sentinel) {
+              feedObserver.observe(sentinel);
+            }
           }
         });
       }, {
@@ -197,40 +196,36 @@ jQuery(function() {
 
   function getNextBatch(size) {
     var batch = [];
-    var cycleIndexes;
-    var index;
-    var queueIndex;
+    var queue;
 
-    compactProjectIndexes();
-
-    while (batch.length < size && activeProjectIndexes.length) {
-      cycleIndexes = shuffleArray(activeProjectIndexes.slice());
-
-      for (index = 0; index < cycleIndexes.length && batch.length < size; index += 1) {
-        queueIndex = cycleIndexes[index];
-
-        if (!projectQueues[queueIndex].length) {
-          continue;
+    // Keep each shuffled round intact across lazy-loaded batches.
+    while (batch.length < size) {
+      if (!round.length) {
+        round = shuffleArray(projectQueues.filter(hasImages));
+        if (!round.length) {
+          break;
         }
 
-        batch.push(projectQueues[queueIndex].pop());
+        // Avoid consecutive images from one project at a round boundary.
+        if (round.length > 1 && round[round.length - 1] === lastQueue) {
+          round.unshift(round.pop());
+        }
       }
 
-      compactProjectIndexes();
+      queue = round.pop();
+      batch.push(queue.pop());
+      lastQueue = queue;
     }
 
     return batch;
   }
 
-  function compactProjectIndexes() {
-    activeProjectIndexes = activeProjectIndexes.filter(function(index) {
-      return projectQueues[index] && projectQueues[index].length > 0;
-    });
+  function hasImages(queue) {
+    return queue.length > 0;
   }
 
   function hasRemainingImages() {
-    compactProjectIndexes();
-    return activeProjectIndexes.length > 0;
+    return projectQueues.some(hasImages);
   }
 
   function buildBatchMarkup(images) {
@@ -246,10 +241,11 @@ jQuery(function() {
 
   function buildImageMarkup(imageData) {
     var anchorClass = 'section-images-item ' + homeImageClass;
+    var projectName = imageData.title || imageData.link.replace(/^projects\/\d+-|\/index\.html$/g, '').replace(/-/g, ' ');
 
     return [
       "<div class='section-images-item-container'>",
-      "<a class='" + anchorClass + "' href='" + escapeAttribute(imageData.link) + "' data-bg='" + escapeAttribute(imageData.image) + "'></a>",
+      "<a class='" + anchorClass + "' href='" + escapeAttribute(imageData.link) + "' aria-label='View " + escapeAttribute(projectName) + "' data-bg='" + escapeAttribute(imageData.image) + "'></a>",
       '</div>'
     ].join('');
   }
