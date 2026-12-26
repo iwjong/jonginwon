@@ -119,5 +119,3 @@ jonginwon.com is where those different parts of the practice remain connected.
 This repository contains the source for [jonginwon.com](https://www.jonginwon.com) and [iwjong.com](https://www.iwjong.com).
 
 It is the working archive behind a designer-maintained personal portfolio, continuously built and curated since 2015.
-
-For deployment and domain configuration, see [docs/deploy.md](docs/deploy.md).
