@@ -1942,6 +1942,7 @@ body.body-main .main-project-img-item-feature {
 body.body-main,
 body.body-images {
   padding-top: var(--header-height);
+  padding-bottom: calc(6 * var(--grid-gap) + env(safe-area-inset-bottom, 0px));
 }
 
 html,
@@ -2087,7 +2088,7 @@ body.body-main .main-project-text-container {
     padding-bottom: 2rem;
   }
 
-  body.body-main .section-about-text-container,
+  body.body-main .section-about-text-container:not(:last-child),
   body.body-main .main-project-text-container {
     margin-bottom: 2rem;
   }
@@ -2164,7 +2165,7 @@ body.body-main .slides-project-container-vertical .slides-project-grouping {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: var(--grid-gap);
-  padding-block: var(--grid-gap) calc(3 * var(--grid-gap));
+  padding-top: var(--grid-gap);
 }
 
 .footer-project-left-img,
@@ -2256,7 +2257,7 @@ body.body-main .main-project-text-title-item-year {
 }
 
 body.body-about .main-about-container {
-  padding-block: 0 calc(3 * var(--grid-gap));
+  padding-block: 0;
   margin-top: 0;
 }
 
@@ -2424,10 +2425,6 @@ body.body-images .main-images-container {
   justify-content: start;
   gap: var(--grid-gap);
   padding: 0 0 var(--grid-gap) var(--grid-gap);
-}
-
-body.body-images .footer-project-container {
-  padding-block: 0 var(--grid-gap);
 }
 
 .section-images-item:focus-visible {
