@@ -2445,6 +2445,12 @@ body.body-images .main-images-container {
   transition: filter .24s ease-out, var(--mat-transition);
 }
 
+@media (hover: none) and (pointer: coarse) {
+  .body-images .section-images-item {
+    filter: none;
+  }
+}
+
 @media (any-hover: hover) {
   .section-images-item:hover,
   .footer-project-left-container:hover .footer-project-left-img,
