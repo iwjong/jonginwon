@@ -1844,6 +1844,7 @@
   --image-mat: #ebebeb;
   --image-mat-hover: #fff;
   --mat-transition: background-color .24s ease-out;
+  --image-hover-timing: .6s ease-in-out;
   --scrollbar-thumb: #dddddd;
   --image-mat-radius: 0;
   --frame-ratio: 4 / 5;
@@ -2279,7 +2280,7 @@ body.body-about .nav-menu-link-text {
 
 .section-about-img-item,
 .main-project-img-item {
-  transition: background-color .6s ease-in-out;
+  transition: background-color var(--image-hover-timing);
 }
 
 @media (hover: hover) {
@@ -2439,7 +2440,11 @@ body.body-images .main-images-container {
   scroll-margin-block: var(--header-height) 1rem;
 }
 
-.section-images-item,
+.section-images-item {
+  filter: grayscale(1);
+  transition: filter var(--image-hover-timing), background-color var(--image-hover-timing);
+}
+
 .footer-project-left-img,
 .footer-project-right-img {
   filter: grayscale(1);
