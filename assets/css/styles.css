@@ -1842,7 +1842,7 @@
 /* The mat belongs to the page. Project files keep their original proportions. */
 :root {
   --image-mat: #ebebeb;
-  --image-mat-hover: #d3d3d3;
+  --image-mat-hover: #fff;
   --mat-transition: background-color .24s ease-out;
   --scrollbar-thumb: #dddddd;
   --image-mat-radius: 0;
@@ -1851,7 +1851,7 @@
   --header-height: 48px;
   --header-inset: 16px;
   --page-paper: #fff;
-  --gallery-wall: #efefef;
+  --gallery-wall: #fff;
   --image-focus: #222;
 }
 
@@ -1878,39 +1878,34 @@ body.body-main {
 .footer-project-left-img,
 .footer-project-right-img,
 .slides-project-img-item {
-  --frame-width: 100%;
   position: relative;
   box-sizing: border-box;
   height: auto;
   aspect-ratio: var(--frame-ratio);
-  /* Keep the artwork at 70% of the frame width, including gallery slides. */
-  padding: calc(var(--frame-width) * .15);
+  padding: 0;
   border-radius: var(--image-mat-radius);
   background-color: var(--image-mat);
-  background-origin: content-box;
-  background-position: center;
-  background-repeat: no-repeat;
-  background-size: contain;
 }
 
-.image-aspect-portrait {
-  padding-block: calc(var(--frame-width) * .22);
-}
-
-/* Keep the mat in charge of the frame size, independent of the artwork. */
+/* Center the artwork within the frame and preserve its aspect ratio. */
 .artwork {
   position: absolute;
   inset: 0;
-  box-sizing: border-box;
-  width: 100%;
-  height: 100%;
-  padding: inherit;
-  object-fit: contain;
+  margin: auto;
+  width: 70%;
+  height: auto;
+}
+
+.image-aspect-portrait .artwork {
+  /* In a 4:5 frame, each vertical margin is 22% of the frame width. */
+  width: auto;
+  height: 64.8%;
 }
 
 /* Match the height of the landscape boards beside the standby animations. */
 .standby-animation .artwork {
-  padding-inline: 31.8%;
+  width: 36.4%;
+  height: auto;
 }
 
 body.body-main .section-about-img-wrapper,
@@ -2282,7 +2277,13 @@ body.body-about .nav-menu-link-text {
   outline-offset: 3px;
 }
 
+.section-about-img-item,
+.main-project-img-item {
+  transition: background-color .6s ease-in-out;
+}
+
 @media (hover: hover) {
+  .section-about-img-item:hover,
   .main-project-img-item:hover {
     background-color: var(--image-mat-hover);
   }
@@ -2545,6 +2546,8 @@ body.body-images .footer-project-container {
   .nav-container-images .nav-menu-brand-wrapper,
   .nav-container-images .nav-menu-link-item,
   body.body-main .main-project-text-title-item,
+  .section-about-img-item,
+  .main-project-img-item,
   .section-images-item,
   .section-images-item::after,
   .footer-project-left-img,

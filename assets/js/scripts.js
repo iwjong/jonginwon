@@ -168,6 +168,7 @@ jQuery(document).ready(function(){
     $slideMain = $slideGrouping.find('[data-gallery-role="main"]').first();
     $slideNext = $slideGrouping.find('[data-gallery-role="next"]').first();
 
+    $slidePrev.add($slideMain).add($slideNext).append('<img class="artwork" alt="" draggable="false">');
     $slidesContainer.find('.slides-project-counter').remove();
   }
 
@@ -176,9 +177,9 @@ jQuery(document).ready(function(){
     // Only load the current image and its neighbors, even on long project pages.
     $slide
       .toggleClass('image-aspect-portrait', item.element.classList.contains('image-aspect-portrait'))
-      .css('background-image', 'url("' + item.image.src + '")')
       .attr('data-index', index)
       .attr('aria-label', action + ', image ' + (index + 1) + ' of ' + galleryItems.length + ': ' + item.image.alt);
+    $slide.children('.artwork').attr('src', item.image.src);
   }
 
   function renderSlide(index) {
