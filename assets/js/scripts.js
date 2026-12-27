@@ -2,7 +2,6 @@ jQuery(document).ready(function(){
   var $slidesContainer = jQuery('.slides-project-container');
   var $slideGrouping = $slidesContainer.find('.slides-project-grouping').first();
   var $originalLink = $slidesContainer.find('[data-gallery-original]');
-  var $slideImage = jQuery();
   var $slidePrev = jQuery();
   var $slideMain = jQuery();
   var $slideNext = jQuery();
@@ -11,13 +10,6 @@ jQuery(document).ready(function(){
   var currentSlideIndex = 0;
   var aboutBackLinkStorageKey = 'inwon:last-project-page';
   var footerYearStart = 1996;
-  var imageAspectSelector = [
-    '.section-about-img-item',
-    '.main-project-img-item',
-    '.footer-project-left-img',
-    '.footer-project-right-img'
-  ].join(', ');
-  imageAspectSelector += ', .slides-project-img-item';
 
   function isAboutPage() {
     return jQuery('body').hasClass('body-about');
@@ -121,12 +113,12 @@ jQuery(document).ready(function(){
     galleryItems = [];
 
     getProjectImages().each(function() {
-      var imageUrl = jQuery(this).css('background-image');
+      var image = this.querySelector('img');
 
-      if (imageUrl && imageUrl !== 'none') {
+      if (image) {
         galleryItems.push({
           element: this,
-          imageUrl: imageUrl
+          image: image
         });
       }
     });
@@ -175,9 +167,18 @@ jQuery(document).ready(function(){
     $slidePrev = $slideGrouping.find('[data-gallery-role="prev"]').first();
     $slideMain = $slideGrouping.find('[data-gallery-role="main"]').first();
     $slideNext = $slideGrouping.find('[data-gallery-role="next"]').first();
-    $slideImage = $slideGrouping.find('.slides-project-img-item');
 
     $slidesContainer.find('.slides-project-counter').remove();
+  }
+
+  function setSlide($slide, index, action) {
+    var item = galleryItems[index];
+    // Only load the current image and its neighbors, even on long project pages.
+    $slide
+      .toggleClass('image-aspect-portrait', item.element.classList.contains('image-aspect-portrait'))
+      .css('background-image', 'url("' + item.image.src + '")')
+      .attr('data-index', index)
+      .attr('aria-label', action + ', image ' + (index + 1) + ' of ' + galleryItems.length + ': ' + item.image.alt);
   }
 
   function renderSlide(index) {
@@ -193,32 +194,13 @@ jQuery(document).ready(function(){
     previousIndex = (currentSlideIndex - 1 + itemCount) % itemCount;
     nextIndex = (currentSlideIndex + 1) % itemCount;
 
-    $slideMain
-      .css('background-image', galleryItems[currentSlideIndex].imageUrl)
-      .attr('data-index', currentSlideIndex)
-      .attr('aria-label', 'Close gallery, image ' + (currentSlideIndex + 1) + ' of ' + itemCount);
+    setSlide($slideMain, currentSlideIndex, 'Close gallery');
+    setSlide($slidePrev, previousIndex, 'Previous');
+    setSlide($slideNext, nextIndex, 'Next');
 
     if ($originalLink.length) {
-      $originalLink.attr('href', extractBackgroundImageUrl(galleryItems[currentSlideIndex].element));
+      $originalLink.attr('href', galleryItems[currentSlideIndex].image.src);
     }
-
-    if ($slidePrev.length) {
-      $slidePrev
-        .css('background-image', galleryItems[previousIndex].imageUrl)
-        .attr('data-index', previousIndex)
-        .attr('aria-label', 'Previous image ' + (previousIndex + 1) + ' of ' + itemCount);
-    }
-
-    if ($slideNext.length) {
-      $slideNext
-        .css('background-image', galleryItems[nextIndex].imageUrl)
-        .attr('data-index', nextIndex)
-        .attr('aria-label', 'Next image ' + (nextIndex + 1) + ' of ' + itemCount);
-    }
-
-    $slideImage.each(function() {
-      applyImageAspect(this);
-    });
   }
 
   function openGallery(clickedElement) {
@@ -314,96 +296,14 @@ jQuery(document).ready(function(){
     );
   }
 
-  function extractBackgroundImageUrl(element) {
-    var backgroundImage = jQuery(element).css('background-image');
-    var fallbackImage = element.getAttribute('data-bg') || element.getAttribute('data-image') || '';
-    var matches;
-
-    if (!backgroundImage || backgroundImage === 'none') {
-      return fallbackImage;
+  getProjectImages().attr({
+    role: 'button',
+    tabindex: '0',
+    'aria-haspopup': 'dialog',
+    'aria-label': function() {
+      return 'Open gallery: ' + this.querySelector('img').alt;
     }
-
-    matches = /url\((['"]?)(.*?)\1\)/.exec(backgroundImage);
-
-    if (!matches || !matches[2]) {
-      return fallbackImage;
-    }
-
-    return matches[2];
-  }
-
-  function setAspectClass(element, isPortrait) {
-    jQuery(element)
-      .removeClass('image-aspect-pending')
-      .toggleClass('image-aspect-portrait', isPortrait)
-      .toggleClass('image-aspect-landscape', !isPortrait);
-  }
-
-  function applyImageAspect(element) {
-    var imageUrl = extractBackgroundImageUrl(element);
-    var imageLoader;
-    var currentAspectSource = element.dataset.aspectSource || '';
-
-    if (!imageUrl) {
-      return;
-    }
-
-    if ((element.dataset.aspectReady === 'true' || element.dataset.aspectReady === 'loading') && currentAspectSource === imageUrl) {
-      return;
-    }
-
-    element.dataset.aspectSource = imageUrl;
-    element.dataset.aspectReady = 'loading';
-    jQuery(element).addClass('image-aspect-item image-aspect-pending');
-
-    imageLoader = new Image();
-    imageLoader.onload = function() {
-      if (element.dataset.aspectSource !== imageUrl) return;
-      setAspectClass(element, imageLoader.naturalHeight > imageLoader.naturalWidth);
-      element.dataset.aspectReady = 'true';
-    };
-    imageLoader.onerror = function() {
-      if (element.dataset.aspectSource !== imageUrl) return;
-      setAspectClass(element, false);
-      element.dataset.aspectReady = 'error';
-    };
-    imageLoader.src = imageUrl;
-  }
-
-  function applyImageAspectSystem(rootNode) {
-    var root = rootNode || document;
-
-    jQuery(root).find(imageAspectSelector).each(function() {
-      applyImageAspect(this);
-    });
-
-    if (root.matches && root.matches(imageAspectSelector)) {
-      applyImageAspect(root);
-    }
-  }
-
-  window.applyImageAspectSystem = applyImageAspectSystem;
-
-  function initImageAspectObserver() {
-    if (!window.MutationObserver) {
-      return;
-    }
-
-    new MutationObserver(function(mutations) {
-      mutations.forEach(function(mutation) {
-        mutation.addedNodes.forEach(function(node) {
-          if (node.nodeType === 1) {
-            applyImageAspectSystem(node);
-          }
-        });
-      });
-    }).observe(document.body, {
-      childList: true,
-      subtree: true
-    });
-  }
-
-  getProjectImages().attr({ role: 'button', tabindex: '0', 'aria-haspopup': 'dialog' }).on('click', function() {
+  }).on('click', function() {
     openGallery(this);
   });
 
@@ -517,8 +417,6 @@ jQuery(document).ready(function(){
     rememberLastProjectPage();
   });
   initFooterMeta();
-  applyImageAspectSystem(document);
-  initImageAspectObserver();
 });
 
 function _checkSize(){

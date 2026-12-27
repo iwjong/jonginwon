@@ -1879,6 +1879,7 @@ body.body-main {
 .footer-project-right-img,
 .slides-project-img-item {
   --frame-width: 100%;
+  position: relative;
   box-sizing: border-box;
   height: auto;
   aspect-ratio: var(--frame-ratio);
@@ -1892,13 +1893,24 @@ body.body-main {
   background-size: contain;
 }
 
-.image-aspect-item.image-aspect-portrait {
+.image-aspect-portrait {
   padding-block: calc(var(--frame-width) * .22);
 }
 
+/* Keep the mat in charge of the frame size, independent of the artwork. */
+.artwork {
+  position: absolute;
+  inset: 0;
+  box-sizing: border-box;
+  width: 100%;
+  height: 100%;
+  padding: inherit;
+  object-fit: contain;
+}
+
 /* Match the height of the landscape boards beside the standby animations. */
-.main-project-img-item.standby-animation {
-  background-size: 52% auto;
+.standby-animation .artwork {
+  padding-inline: 31.8%;
 }
 
 body.body-main .section-about-img-wrapper,

@@ -1,225 +1,756 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
-    <loc>https://www.jonginwon.com/</loc>
+    <loc>https://jonginwon.com/</loc>
     <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
+    <image:image><image:loc>https://jonginwon.com/projects/11-galaxy-s4/ss-galaxy-s4-01.jpg</image:loc></image:image>
   </url>
   <url>
-    <loc>https://www.jonginwon.com/about/</loc>
+    <loc>https://jonginwon.com/about/</loc>
     <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <image:image><image:loc>https://jonginwon.com/about/inwon-fd-branding-02.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/about/inwon-ss-overview-01.jpg</image:loc></image:image>
   </url>
   <url>
-    <loc>https://www.jonginwon.com/projects/02-nartbox/</loc>
+    <loc>https://jonginwon.com/projects/02-nartbox/</loc>
     <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+    <image:image><image:loc>https://jonginwon.com/projects/02-nartbox/fl-nartbox-01.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/02-nartbox/fl-nartbox-02.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/02-nartbox/fl-nartbox-03.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/02-nartbox/fl-nartbox-04.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/02-nartbox/fl-nartbox-05.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/02-nartbox/fl-nartbox-06.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/02-nartbox/fl-nartbox-07.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/02-nartbox/fl-nartbox-08.jpg</image:loc></image:image>
   </url>
   <url>
-    <loc>https://www.jonginwon.com/projects/03-designalto/</loc>
+    <loc>https://jonginwon.com/projects/03-designalto/</loc>
     <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+    <image:image><image:loc>https://jonginwon.com/projects/03-designalto/fl-designalto-01.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/03-designalto/fl-designalto-02.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/03-designalto/fl-designalto-03.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/03-designalto/fl-designalto-04.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/03-designalto/fl-designalto-05.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/03-designalto/fl-designalto-06.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/03-designalto/fl-designalto-07.jpg</image:loc></image:image>
   </url>
   <url>
-    <loc>https://www.jonginwon.com/projects/05-standby-screen/</loc>
+    <loc>https://jonginwon.com/projects/05-standby-screen/</loc>
     <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+    <image:image><image:loc>https://jonginwon.com/projects/05-standby-screen/ss-standby-screen-01.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/05-standby-screen/ss-standby-screen-01-2.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/05-standby-screen/ss-standby-screen-02.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/05-standby-screen/ss-standby-screen-03.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/05-standby-screen/ss-standby-screen-04.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/05-standby-screen/ss-standby-screen-05.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/05-standby-screen/idle04.gif</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/05-standby-screen/idle05.gif</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/05-standby-screen/idle06.gif</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/05-standby-screen/idle07.gif</image:loc></image:image>
   </url>
   <url>
-    <loc>https://www.jonginwon.com/projects/06-joy/</loc>
+    <loc>https://jonginwon.com/projects/06-joy/</loc>
     <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+    <image:image><image:loc>https://jonginwon.com/projects/06-joy/ss-joy-01.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/06-joy/ss-joy-02.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/06-joy/ss-joy-03.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/06-joy/ss-joy-03-2.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/06-joy/ss-joy-03-3.gif</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/06-joy/ss-joy-04.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/06-joy/ss-joy-06.gif</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/06-joy/ss-joy-05.jpg</image:loc></image:image>
   </url>
   <url>
-    <loc>https://www.jonginwon.com/projects/06-livingworld/</loc>
+    <loc>https://jonginwon.com/projects/06-livingworld/</loc>
     <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+    <image:image><image:loc>https://jonginwon.com/projects/06-livingworld/ss-living-world-01.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/06-livingworld/ss-living-world-02.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/06-livingworld/ss-living-world-03.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/06-livingworld/ss-living-world-04.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/06-livingworld/ss-living-world-05.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/06-livingworld/ss-living-world-06.gif</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/06-livingworld/ss-living-world-07.jpg</image:loc></image:image>
   </url>
   <url>
-    <loc>https://www.jonginwon.com/projects/07-fiore/</loc>
+    <loc>https://jonginwon.com/projects/07-fiore/</loc>
     <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+    <image:image><image:loc>https://jonginwon.com/projects/07-fiore/ss-fiore-00.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/07-fiore/ss-fiore-01.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/07-fiore/ss-fiore-02.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/07-fiore/ss-fiore-03.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/07-fiore/ss-fiore-04.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/07-fiore/ss-fiore-05.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/07-fiore/ss-fiore-06.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/07-fiore/ss-fiore-07.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/07-fiore/ss-fiore-08.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/07-fiore/ss-fiore-09.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/07-fiore/ss-fiore-10.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/07-fiore/ss-fiore-11.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/07-fiore/ss-fiore-12.jpg</image:loc></image:image>
   </url>
   <url>
-    <loc>https://www.jonginwon.com/projects/08-multimedia-devices/</loc>
+    <loc>https://jonginwon.com/projects/08-multimedia-devices/</loc>
     <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+    <image:image><image:loc>https://jonginwon.com/projects/08-multimedia-devices/ss-multimedia-devices-01.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/08-multimedia-devices/ss-multimedia-devices-02.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/08-multimedia-devices/ss-multimedia-devices-03.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/08-multimedia-devices/ss-multimedia-devices-04.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/08-multimedia-devices/ss-multimedia-devices-05.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/08-multimedia-devices/ss-multimedia-devices-06.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/08-multimedia-devices/ss-multimedia-devices-07.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/08-multimedia-devices/ss-multimedia-devices-08.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/08-multimedia-devices/ss-multimedia-devices-09.gif</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/08-multimedia-devices/ss-multimedia-devices-10.gif</image:loc></image:image>
   </url>
   <url>
-    <loc>https://www.jonginwon.com/projects/08-touchwiz/</loc>
+    <loc>https://jonginwon.com/projects/08-touchwiz/</loc>
     <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+    <image:image><image:loc>https://jonginwon.com/projects/08-touchwiz/ss-touchwiz-01.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/08-touchwiz/ss-touchwiz-02.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/08-touchwiz/ss-touchwiz-03.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/08-touchwiz/ss-touchwiz-04.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/08-touchwiz/ss-touchwiz-05.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/08-touchwiz/ss-touchwiz-06.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/08-touchwiz/ss-touchwiz-07.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/08-touchwiz/ss-touchwiz-08.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/08-touchwiz/ss-touchwiz-08-2.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/08-touchwiz/ss-touchwiz-10-2.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/08-touchwiz/ss-touchwiz-09.gif</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/08-touchwiz/ss-touchwiz-10.jpg</image:loc></image:image>
   </url>
   <url>
-    <loc>https://www.jonginwon.com/projects/09-galaxy-s3/</loc>
+    <loc>https://jonginwon.com/projects/09-galaxy-s3/</loc>
     <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+    <image:image><image:loc>https://jonginwon.com/projects/09-galaxy-s3/ss-galaxy-s3-01.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/09-galaxy-s3/ss-galaxy-s3-02.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/09-galaxy-s3/ss-galaxy-s3-03.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/09-galaxy-s3/ss-galaxy-s3-04.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/09-galaxy-s3/ss-galaxy-s3-04-1.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/09-galaxy-s3/ss-galaxy-s3-04-2.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/09-galaxy-s3/ss-galaxy-s3-05.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/09-galaxy-s3/ss-galaxy-s3-06.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/09-galaxy-s3/ss-galaxy-s3-07.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/09-galaxy-s3/ss-galaxy-s3-08.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/09-galaxy-s3/ss-galaxy-s3-09.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/09-galaxy-s3/ss-galaxy-s3-10.jpg</image:loc></image:image>
   </url>
   <url>
-    <loc>https://www.jonginwon.com/projects/11-galaxy-s4/</loc>
+    <loc>https://jonginwon.com/projects/11-galaxy-s4/</loc>
     <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+    <image:image><image:loc>https://jonginwon.com/projects/11-galaxy-s4/ss-galaxy-s4-07.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/11-galaxy-s4/ss-galaxy-s4-02.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/11-galaxy-s4/ss-galaxy-s4-03.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/11-galaxy-s4/ss-galaxy-s4-04.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/11-galaxy-s4/ss-galaxy-s4-05.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/11-galaxy-s4/ss-galaxy-s4-06.jpg</image:loc></image:image>
   </url>
   <url>
-    <loc>https://www.jonginwon.com/projects/12-galaxy-gear/</loc>
+    <loc>https://jonginwon.com/projects/12-galaxy-gear/</loc>
     <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+    <image:image><image:loc>https://jonginwon.com/projects/12-galaxy-gear/ss-galaxy-gear-00.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/12-galaxy-gear/ss-galaxy-gear-01.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/12-galaxy-gear/ss-galaxy-gear-01-2.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/12-galaxy-gear/ss-galaxy-gear-01-3.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/12-galaxy-gear/ss-galaxy-gear-01-4.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/12-galaxy-gear/ss-galaxy-gear-02.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/12-galaxy-gear/ss-galaxy-gear-03.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/12-galaxy-gear/ss-galaxy-gear-04.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/12-galaxy-gear/ss-galaxy-gear-05.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/12-galaxy-gear/ss-galaxy-gear-06.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/12-galaxy-gear/ss-galaxy-gear-07.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/12-galaxy-gear/ss-galaxy-gear-08.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/12-galaxy-gear/ss-galaxy-gear-09.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/12-galaxy-gear/ss-galaxy-gear-10.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/12-galaxy-gear/ss-galaxy-gear-11.jpg</image:loc></image:image>
   </url>
   <url>
-    <loc>https://www.jonginwon.com/projects/13-galaxy-camera/</loc>
+    <loc>https://jonginwon.com/projects/13-galaxy-camera/</loc>
     <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+    <image:image><image:loc>https://jonginwon.com/projects/13-galaxy-camera/ss-galaxy-camera-00.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/13-galaxy-camera/ss-galaxy-camera-01.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/13-galaxy-camera/ss-galaxy-camera-02.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/13-galaxy-camera/ss-galaxy-camera-03.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/13-galaxy-camera/ss-galaxy-camera-04.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/13-galaxy-camera/ss-galaxy-camera-05.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/13-galaxy-camera/ss-galaxy-camera-06.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/13-galaxy-camera/ss-galaxy-camera-07.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/13-galaxy-camera/ss-galaxy-camera-08.gif</image:loc></image:image>
   </url>
   <url>
-    <loc>https://www.jonginwon.com/projects/16-air-harp/</loc>
+    <loc>https://jonginwon.com/projects/16-air-harp/</loc>
     <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+    <image:image><image:loc>https://jonginwon.com/projects/16-air-harp/mfa-air-harp-00.gif</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/16-air-harp/mfa-air-harp-01.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/16-air-harp/mfa-air-harp-02.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/16-air-harp/mfa-air-harp-03.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/16-air-harp/mfa-air-harp-04.jpg</image:loc></image:image>
   </url>
   <url>
-    <loc>https://www.jonginwon.com/projects/16-mobile-health-system/</loc>
+    <loc>https://jonginwon.com/projects/16-mobile-health-system/</loc>
     <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+    <image:image><image:loc>https://jonginwon.com/projects/16-mobile-health-system/mfa-mobile-health-system-01.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/16-mobile-health-system/mfa-mobile-health-system-02.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/16-mobile-health-system/mfa-mobile-health-system-02-2.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/16-mobile-health-system/mfa-mobile-health-system-02-3.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/16-mobile-health-system/mfa-mobile-health-system-02-4.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/16-mobile-health-system/mfa-mobile-health-system-03.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/16-mobile-health-system/mfa-mobile-health-system-04.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/16-mobile-health-system/mfa-mobile-health-system-05.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/16-mobile-health-system/mfa-mobile-health-system-05-2.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/16-mobile-health-system/mfa-mobile-health-system-05-3.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/16-mobile-health-system/mfa-mobile-health-system-06.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/16-mobile-health-system/mfa-mobile-health-system-06-2.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/16-mobile-health-system/mfa-mobile-health-system-06-3.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/16-mobile-health-system/mfa-mobile-health-system-07.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/16-mobile-health-system/mfa-mobile-health-system-08.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/16-mobile-health-system/mfa-mobile-health-system-09.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/16-mobile-health-system/mfa-mobile-health-system-10.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/16-mobile-health-system/mfa-mobile-health-system-11.jpg</image:loc></image:image>
   </url>
   <url>
-    <loc>https://www.jonginwon.com/projects/17-seedly/</loc>
+    <loc>https://jonginwon.com/projects/17-seedly/</loc>
     <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+    <image:image><image:loc>https://jonginwon.com/projects/17-seedly/mfa-seedly-00.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/17-seedly/mfa-seedly-01.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/17-seedly/mfa-seedly-02.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/17-seedly/mfa-seedly-03.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/17-seedly/mfa-seedly-03-2.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/17-seedly/mfa-seedly-04.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/17-seedly/mfa-seedly-05.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/17-seedly/mfa-seedly-06.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/17-seedly/mfa-seedly-06-2.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/17-seedly/mfa-seedly-07.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/17-seedly/mfa-seedly-08.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/17-seedly/mfa-seedly-09.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/17-seedly/mfa-seedly-10.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/17-seedly/mfa-seedly-11.jpg</image:loc></image:image>
   </url>
   <url>
-    <loc>https://www.jonginwon.com/projects/17-touch-enabled-flight-deck-system/</loc>
+    <loc>https://jonginwon.com/projects/17-touch-enabled-flight-deck-system/</loc>
     <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+    <image:image><image:loc>https://jonginwon.com/projects/17-touch-enabled-flight-deck-system/mfa-touch-enabled-flight-deck-system-00.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/17-touch-enabled-flight-deck-system/mfa-touch-enabled-flight-deck-system-01.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/17-touch-enabled-flight-deck-system/mfa-touch-enabled-flight-deck-system-02.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/17-touch-enabled-flight-deck-system/mfa-touch-enabled-flight-deck-system-03.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/17-touch-enabled-flight-deck-system/mfa-touch-enabled-flight-deck-system-04.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/17-touch-enabled-flight-deck-system/mfa-touch-enabled-flight-deck-system-05.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/17-touch-enabled-flight-deck-system/mfa-touch-enabled-flight-deck-system-06.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/17-touch-enabled-flight-deck-system/mfa-touch-enabled-flight-deck-system-06-2.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/17-touch-enabled-flight-deck-system/mfa-touch-enabled-flight-deck-system-06-3.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/17-touch-enabled-flight-deck-system/mfa-touch-enabled-flight-deck-system-07.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/17-touch-enabled-flight-deck-system/mfa-touch-enabled-flight-deck-system-08.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/17-touch-enabled-flight-deck-system/mfa-touch-enabled-flight-deck-system-09.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/17-touch-enabled-flight-deck-system/mfa-touch-enabled-flight-deck-system-10.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/17-touch-enabled-flight-deck-system/mfa-touch-enabled-flight-deck-system-11.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/17-touch-enabled-flight-deck-system/mfa-touch-enabled-flight-deck-system-11-2.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/17-touch-enabled-flight-deck-system/mfa-touch-enabled-flight-deck-system-12.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/17-touch-enabled-flight-deck-system/mfa-touch-enabled-flight-deck-system-13.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/17-touch-enabled-flight-deck-system/mfa-touch-enabled-flight-deck-system-14.jpg</image:loc></image:image>
   </url>
   <url>
-    <loc>https://www.jonginwon.com/projects/18-future-mobility-experience/</loc>
+    <loc>https://jonginwon.com/projects/18-future-mobility-experience/</loc>
     <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+    <image:image><image:loc>https://jonginwon.com/projects/18-future-mobility-experience/mfa-future-mobility-experience-00.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/18-future-mobility-experience/mfa-future-mobility-experience-01.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/18-future-mobility-experience/mfa-future-mobility-experience-02.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/18-future-mobility-experience/mfa-future-mobility-experience-01-2.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/18-future-mobility-experience/mfa-future-mobility-experience-03.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/18-future-mobility-experience/mfa-future-mobility-experience-04.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/18-future-mobility-experience/mfa-future-mobility-experience-05.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/18-future-mobility-experience/mfa-future-mobility-experience-06.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/18-future-mobility-experience/mfa-future-mobility-experience-07.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/18-future-mobility-experience/mfa-future-mobility-experience-08.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/18-future-mobility-experience/mfa-future-mobility-experience-10.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/18-future-mobility-experience/mfa-future-mobility-experience-11.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/18-future-mobility-experience/mfa-future-mobility-experience-12.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/18-future-mobility-experience/mfa-future-mobility-experience-13.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/18-future-mobility-experience/mfa-future-mobility-experience-14.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/18-future-mobility-experience/mfa-future-mobility-experience-15.jpg</image:loc></image:image>
   </url>
   <url>
-    <loc>https://www.jonginwon.com/projects/18-interactive-mural/</loc>
+    <loc>https://jonginwon.com/projects/18-interactive-mural/</loc>
     <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+    <image:image><image:loc>https://jonginwon.com/projects/18-interactive-mural/mfa-interactive-painting-wall-01.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/18-interactive-mural/mfa-interactive-painting-wall-02.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/18-interactive-mural/mfa-interactive-painting-wall-03.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/18-interactive-mural/mfa-interactive-painting-wall-04.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/18-interactive-mural/mfa-interactive-painting-wall-05.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/18-interactive-mural/mfa-interactive-painting-wall-06.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/18-interactive-mural/mfa-interactive-painting-wall-07.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/18-interactive-mural/mfa-interactive-painting-wall-08.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/18-interactive-mural/mfa-interactive-painting-wall-09.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/18-interactive-mural/mfa-interactive-painting-wall-10.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/18-interactive-mural/mfa-interactive-painting-wall-11.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/18-interactive-mural/mfa-interactive-painting-wall-12.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/18-interactive-mural/mfa-interactive-painting-wall-13.jpg</image:loc></image:image>
   </url>
   <url>
-    <loc>https://www.jonginwon.com/projects/19-adventures-of-fren/</loc>
+    <loc>https://jonginwon.com/projects/19-adventures-of-fren/</loc>
     <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+    <image:image><image:loc>https://jonginwon.com/projects/19-adventures-of-fren/fd-adventures-of-fren-00.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/19-adventures-of-fren/fd-adventures-of-fren-01.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/19-adventures-of-fren/fd-adventures-of-fren-01-1.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/19-adventures-of-fren/fd-adventures-of-fren-01-2.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/19-adventures-of-fren/fd-adventures-of-fren-01-3.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/19-adventures-of-fren/fd-adventures-of-fren-01-4.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/19-adventures-of-fren/fd-adventures-of-fren-02.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/19-adventures-of-fren/fd-adventures-of-fren-03.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/19-adventures-of-fren/fd-adventures-of-fren-04.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/19-adventures-of-fren/fd-adventures-of-fren-05.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/19-adventures-of-fren/fd-adventures-of-fren-06.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/19-adventures-of-fren/fd-adventures-of-fren-07.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/19-adventures-of-fren/fd-adventures-of-fren-08.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/19-adventures-of-fren/fd-adventures-of-fren-09.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/19-adventures-of-fren/fd-adventures-of-fren-10.jpg</image:loc></image:image>
   </url>
   <url>
-    <loc>https://www.jonginwon.com/projects/19-nouclair/</loc>
+    <loc>https://jonginwon.com/projects/19-nouclair/</loc>
     <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+    <image:image><image:loc>https://jonginwon.com/projects/19-nouclair/fd-nouclair-01.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/19-nouclair/fd-nouclair-01-1.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/19-nouclair/fd-nouclair-01-2.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/19-nouclair/fd-nouclair-01-3.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/19-nouclair/fd-nouclair-01-4.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/19-nouclair/fd-nouclair-02.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/19-nouclair/fd-nouclair-02-2.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/19-nouclair/fd-nouclair-02-3.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/19-nouclair/fd-nouclair-03.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/19-nouclair/fd-nouclair-04.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/19-nouclair/fd-nouclair-04-2.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/19-nouclair/fd-nouclair-05.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/19-nouclair/fd-nouclair-08.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/19-nouclair/fd-nouclair-09.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/19-nouclair/fd-nouclair-09-2.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/19-nouclair/fd-nouclair-09-2-2.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/19-nouclair/fd-nouclair-09-3.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/19-nouclair/fd-nouclair-09-4.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/19-nouclair/fd-nouclair-09-5.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/19-nouclair/fd-nouclair-09-6.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/19-nouclair/fd-nouclair-10.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/19-nouclair/fd-nouclair-11.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/19-nouclair/fd-nouclair-12.gif</image:loc></image:image>
   </url>
   <url>
-    <loc>https://www.jonginwon.com/projects/19-savannah-coffee-roasters/</loc>
+    <loc>https://jonginwon.com/projects/19-savannah-coffee-roasters/</loc>
     <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+    <image:image><image:loc>https://jonginwon.com/projects/19-savannah-coffee-roasters/fd-savannah-coffee-roasters-01.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/19-savannah-coffee-roasters/fd-savannah-coffee-roasters-02.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/19-savannah-coffee-roasters/fd-savannah-coffee-roasters-03.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/19-savannah-coffee-roasters/fd-savannah-coffee-roasters-05.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/19-savannah-coffee-roasters/fd-savannah-coffee-roasters-06.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/19-savannah-coffee-roasters/fd-savannah-coffee-roasters-06-2.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/19-savannah-coffee-roasters/fd-savannah-coffee-roasters-07.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/19-savannah-coffee-roasters/fd-savannah-coffee-roasters-09.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/19-savannah-coffee-roasters/fd-savannah-coffee-roasters-10.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/19-savannah-coffee-roasters/fd-savannah-coffee-roasters-11.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/19-savannah-coffee-roasters/fd-savannah-coffee-roasters-12.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/19-savannah-coffee-roasters/fd-savannah-coffee-roasters-12-1.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/19-savannah-coffee-roasters/fd-savannah-coffee-roasters-12-2.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/19-savannah-coffee-roasters/fd-savannah-coffee-roasters-12-3.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/19-savannah-coffee-roasters/fd-savannah-coffee-roasters-12-4.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/19-savannah-coffee-roasters/fd-savannah-coffee-roasters-12-5.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/19-savannah-coffee-roasters/fd-savannah-coffee-roasters-12-6.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/19-savannah-coffee-roasters/fd-savannah-coffee-roasters-12-7.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/19-savannah-coffee-roasters/fd-savannah-coffee-roasters-13.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/19-savannah-coffee-roasters/fd-savannah-coffee-roasters-14.jpg</image:loc></image:image>
   </url>
   <url>
-    <loc>https://www.jonginwon.com/projects/19-three-brothers/</loc>
+    <loc>https://jonginwon.com/projects/19-three-brothers/</loc>
     <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+    <image:image><image:loc>https://jonginwon.com/projects/19-three-brothers/fd-three-brothers-01.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/19-three-brothers/fd-three-brothers-02.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/19-three-brothers/fd-three-brothers-03.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/19-three-brothers/fd-three-brothers-04.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/19-three-brothers/fd-three-brothers-05.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/19-three-brothers/fd-three-brothers-06.jpg</image:loc></image:image>
   </url>
   <url>
-    <loc>https://www.jonginwon.com/projects/20-sfch-pediatric-healing-environment/</loc>
+    <loc>https://jonginwon.com/projects/20-sfch-pediatric-healing-environment/</loc>
     <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+    <image:image><image:loc>https://jonginwon.com/projects/20-sfch-pediatric-healing-environment/fd-pediatric-healing-environment-00.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/20-sfch-pediatric-healing-environment/fd-pediatric-healing-environment-01.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/20-sfch-pediatric-healing-environment/fd-pediatric-healing-environment-02.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/20-sfch-pediatric-healing-environment/fd-pediatric-healing-environment-03.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/20-sfch-pediatric-healing-environment/fd-pediatric-healing-environment-04.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/20-sfch-pediatric-healing-environment/fd-pediatric-healing-environment-05.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/20-sfch-pediatric-healing-environment/fd-pediatric-healing-environment-06.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/20-sfch-pediatric-healing-environment/fd-pediatric-healing-environment-07.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/20-sfch-pediatric-healing-environment/fd-pediatric-healing-environment-08.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/20-sfch-pediatric-healing-environment/fd-pediatric-healing-environment-09.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/20-sfch-pediatric-healing-environment/fd-pediatric-healing-environment-10.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/20-sfch-pediatric-healing-environment/fd-pediatric-healing-environment-11.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/20-sfch-pediatric-healing-environment/fd-pediatric-healing-environment-11-2.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/20-sfch-pediatric-healing-environment/fd-pediatric-healing-environment-12.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/20-sfch-pediatric-healing-environment/fd-pediatric-healing-environment-13.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/20-sfch-pediatric-healing-environment/fd-pediatric-healing-environment-13-2.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/20-sfch-pediatric-healing-environment/fd-pediatric-healing-environment-14.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/20-sfch-pediatric-healing-environment/fd-pediatric-healing-environment-15.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/20-sfch-pediatric-healing-environment/fd-pediatric-healing-environment-16.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/20-sfch-pediatric-healing-environment/fd-pediatric-healing-environment-17.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/20-sfch-pediatric-healing-environment/fd-pediatric-healing-environment-18.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/20-sfch-pediatric-healing-environment/fd-pediatric-healing-environment-19.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/20-sfch-pediatric-healing-environment/fd-pediatric-healing-environment-20.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/20-sfch-pediatric-healing-environment/fd-pediatric-healing-environment-21.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/20-sfch-pediatric-healing-environment/fd-pediatric-healing-environment-22.jpg</image:loc></image:image>
   </url>
   <url>
-    <loc>https://www.jonginwon.com/projects/20-uva-therapeutic-playroom/</loc>
+    <loc>https://jonginwon.com/projects/20-uva-therapeutic-playroom/</loc>
     <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+    <image:image><image:loc>https://jonginwon.com/projects/20-uva-therapeutic-playroom/fd-therapeutic-playroom-01.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/20-uva-therapeutic-playroom/fd-therapeutic-playroom-02.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/20-uva-therapeutic-playroom/fd-therapeutic-playroom-03.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/20-uva-therapeutic-playroom/fd-therapeutic-playroom-04.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/20-uva-therapeutic-playroom/fd-therapeutic-playroom-04-2.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/20-uva-therapeutic-playroom/fd-therapeutic-playroom-05.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/20-uva-therapeutic-playroom/fd-therapeutic-playroom-06.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/20-uva-therapeutic-playroom/fd-therapeutic-playroom-07.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/20-uva-therapeutic-playroom/fd-therapeutic-playroom-08.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/20-uva-therapeutic-playroom/fd-therapeutic-playroom-09.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/20-uva-therapeutic-playroom/fd-therapeutic-playroom-10.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/20-uva-therapeutic-playroom/fd-therapeutic-playroom-11.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/20-uva-therapeutic-playroom/fd-therapeutic-playroom-12.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/20-uva-therapeutic-playroom/fd-therapeutic-playroom-13.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/20-uva-therapeutic-playroom/fd-therapeutic-playroom-14.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/20-uva-therapeutic-playroom/fd-therapeutic-playroom-15.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/20-uva-therapeutic-playroom/fd-therapeutic-playroom-16.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/20-uva-therapeutic-playroom/fd-therapeutic-playroom-17.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/20-uva-therapeutic-playroom/fd-therapeutic-playroom-17-2.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/20-uva-therapeutic-playroom/fd-therapeutic-playroom-18.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/20-uva-therapeutic-playroom/fd-therapeutic-playroom-19.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/20-uva-therapeutic-playroom/fd-therapeutic-playroom-20.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/20-uva-therapeutic-playroom/fd-therapeutic-playroom-21.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/20-uva-therapeutic-playroom/fd-therapeutic-playroom-22.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/20-uva-therapeutic-playroom/fd-therapeutic-playroom-23.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/20-uva-therapeutic-playroom/fd-therapeutic-playroom-24.jpg</image:loc></image:image>
   </url>
   <url>
-    <loc>https://www.jonginwon.com/projects/21-hca-healing-garden/</loc>
+    <loc>https://jonginwon.com/projects/21-hca-healing-garden/</loc>
     <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+    <image:image><image:loc>https://jonginwon.com/projects/21-hca-healing-garden/fd-healing-garden-00.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/21-hca-healing-garden/fd-healing-garden-01.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/21-hca-healing-garden/fd-healing-garden-02.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/21-hca-healing-garden/fd-healing-garden-03.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/21-hca-healing-garden/fd-healing-garden-04.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/21-hca-healing-garden/fd-healing-garden-04-2.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/21-hca-healing-garden/fd-healing-garden-04-3.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/21-hca-healing-garden/fd-healing-garden-05.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/21-hca-healing-garden/fd-healing-garden-06.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/21-hca-healing-garden/fd-healing-garden-07.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/21-hca-healing-garden/fd-healing-garden-08.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/21-hca-healing-garden/fd-healing-garden-09.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/21-hca-healing-garden/fd-healing-garden-09-2.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/21-hca-healing-garden/fd-healing-garden-09-3.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/21-hca-healing-garden/fd-healing-garden-10.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/21-hca-healing-garden/fd-healing-garden-11.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/21-hca-healing-garden/fd-healing-garden-12.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/21-hca-healing-garden/fd-healing-garden-13.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/21-hca-healing-garden/fd-healing-garden-14.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/21-hca-healing-garden/fd-healing-garden-15.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/21-hca-healing-garden/fd-healing-garden-16.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/21-hca-healing-garden/fd-healing-garden-17.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/21-hca-healing-garden/fd-healing-garden-18.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/21-hca-healing-garden/fd-healing-garden-19.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/21-hca-healing-garden/fd-healing-garden-20.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/21-hca-healing-garden/fd-healing-garden-22.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/21-hca-healing-garden/fd-healing-garden-23.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/21-hca-healing-garden/fd-healing-garden-24.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/21-hca-healing-garden/fd-healing-garden-25.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/21-hca-healing-garden/fd-healing-garden-26.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/21-hca-healing-garden/fd-healing-garden-27.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/21-hca-healing-garden/fd-healing-garden-28.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/21-hca-healing-garden/fd-healing-garden-29.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/21-hca-healing-garden/fd-healing-garden-30.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/21-hca-healing-garden/fd-healing-garden-31.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/21-hca-healing-garden/fd-healing-garden-32.jpg</image:loc></image:image>
   </url>
   <url>
-    <loc>https://www.jonginwon.com/projects/21-sfch-hematology-oncology/</loc>
+    <loc>https://jonginwon.com/projects/21-sfch-hematology-oncology/</loc>
     <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+    <image:image><image:loc>https://jonginwon.com/projects/21-sfch-hematology-oncology/fd-hematology-oncology-00.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/21-sfch-hematology-oncology/fd-hematology-oncology-01.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/21-sfch-hematology-oncology/fd-hematology-oncology-02.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/21-sfch-hematology-oncology/fd-hematology-oncology-03.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/21-sfch-hematology-oncology/fd-hematology-oncology-04.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/21-sfch-hematology-oncology/fd-hematology-oncology-05.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/21-sfch-hematology-oncology/fd-hematology-oncology-06.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/21-sfch-hematology-oncology/fd-hematology-oncology-07.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/21-sfch-hematology-oncology/fd-hematology-oncology-08.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/21-sfch-hematology-oncology/fd-hematology-oncology-09.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/21-sfch-hematology-oncology/fd-hematology-oncology-10.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/21-sfch-hematology-oncology/fd-hematology-oncology-11.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/21-sfch-hematology-oncology/fd-hematology-oncology-12.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/21-sfch-hematology-oncology/fd-hematology-oncology-13.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/21-sfch-hematology-oncology/fd-hematology-oncology-14.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/21-sfch-hematology-oncology/fd-hematology-oncology-15.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/21-sfch-hematology-oncology/fd-hematology-oncology-16.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/21-sfch-hematology-oncology/fd-hematology-oncology-17.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/21-sfch-hematology-oncology/fd-hematology-oncology-18.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/21-sfch-hematology-oncology/fd-hematology-oncology-19.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/21-sfch-hematology-oncology/fd-hematology-oncology-20.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/21-sfch-hematology-oncology/fd-hematology-oncology-21.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/21-sfch-hematology-oncology/fd-hematology-oncology-22.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/21-sfch-hematology-oncology/fd-hematology-oncology-23.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/21-sfch-hematology-oncology/fd-hematology-oncology-24.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/21-sfch-hematology-oncology/fd-hematology-oncology-25.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/21-sfch-hematology-oncology/fd-hematology-oncology-26.jpg</image:loc></image:image>
   </url>
   <url>
-    <loc>https://www.jonginwon.com/projects/21-uva-seventh-floor/</loc>
+    <loc>https://jonginwon.com/projects/21-uva-seventh-floor/</loc>
     <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+    <image:image><image:loc>https://jonginwon.com/projects/21-uva-seventh-floor/fd-seventh-floor-00.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/21-uva-seventh-floor/fd-seventh-floor-01.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/21-uva-seventh-floor/fd-seventh-floor-02.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/21-uva-seventh-floor/fd-seventh-floor-03.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/21-uva-seventh-floor/fd-seventh-floor-03-2.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/21-uva-seventh-floor/fd-seventh-floor-04.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/21-uva-seventh-floor/fd-seventh-floor-04-2.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/21-uva-seventh-floor/fd-seventh-floor-04-3.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/21-uva-seventh-floor/fd-seventh-floor-04-4.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/21-uva-seventh-floor/fd-seventh-floor-04-5.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/21-uva-seventh-floor/fd-seventh-floor-05.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/21-uva-seventh-floor/fd-seventh-floor-06.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/21-uva-seventh-floor/fd-seventh-floor-06-2.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/21-uva-seventh-floor/fd-seventh-floor-07.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/21-uva-seventh-floor/fd-seventh-floor-07-2.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/21-uva-seventh-floor/fd-seventh-floor-07-3.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/21-uva-seventh-floor/fd-seventh-floor-08.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/21-uva-seventh-floor/fd-seventh-floor-09.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/21-uva-seventh-floor/fd-seventh-floor-10.jpg</image:loc></image:image>
   </url>
   <url>
-    <loc>https://www.jonginwon.com/projects/22-sfch-observation-unit/</loc>
+    <loc>https://jonginwon.com/projects/22-sfch-observation-unit/</loc>
     <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+    <image:image><image:loc>https://jonginwon.com/projects/22-sfch-observation-unit/fd-observation-unit-00.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/22-sfch-observation-unit/fd-observation-unit-01.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/22-sfch-observation-unit/fd-observation-unit-02.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/22-sfch-observation-unit/fd-observation-unit-03.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/22-sfch-observation-unit/fd-observation-unit-03-1.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/22-sfch-observation-unit/fd-observation-unit-04.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/22-sfch-observation-unit/fd-observation-unit-05.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/22-sfch-observation-unit/fd-observation-unit-06.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/22-sfch-observation-unit/fd-observation-unit-07.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/22-sfch-observation-unit/fd-observation-unit-08.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/22-sfch-observation-unit/fd-observation-unit-09.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/22-sfch-observation-unit/fd-observation-unit-10.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/22-sfch-observation-unit/fd-observation-unit-11.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/22-sfch-observation-unit/fd-observation-unit-13.jpg</image:loc></image:image>
   </url>
   <url>
-    <loc>https://www.jonginwon.com/projects/23-telfair-childrens-art-museum/</loc>
+    <loc>https://jonginwon.com/projects/23-telfair-childrens-art-museum/</loc>
     <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+    <image:image><image:loc>https://jonginwon.com/projects/23-telfair-childrens-art-museum/fd-tcam-00.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/23-telfair-childrens-art-museum/fd-tcam-01.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/23-telfair-childrens-art-museum/fd-tcam-02.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/23-telfair-childrens-art-museum/fd-tcam-03.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/23-telfair-childrens-art-museum/fd-tcam-04.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/23-telfair-childrens-art-museum/fd-tcam-05.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/23-telfair-childrens-art-museum/fd-tcam-06.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/23-telfair-childrens-art-museum/fd-tcam-07.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/23-telfair-childrens-art-museum/fd-tcam-08.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/23-telfair-childrens-art-museum/fd-tcam-09.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/23-telfair-childrens-art-museum/fd-tcam-10.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/23-telfair-childrens-art-museum/fd-tcam-11.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/23-telfair-childrens-art-museum/fd-tcam-12.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/23-telfair-childrens-art-museum/fd-tcam-13.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/23-telfair-childrens-art-museum/fd-tcam-14.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/23-telfair-childrens-art-museum/fd-tcam-15.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/23-telfair-childrens-art-museum/fd-tcam-16.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/23-telfair-childrens-art-museum/fd-tcam-17.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/23-telfair-childrens-art-museum/fd-tcam-18.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/23-telfair-childrens-art-museum/fd-tcam-19.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/23-telfair-childrens-art-museum/fd-tcam-20.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/23-telfair-childrens-art-museum/fd-tcam-21.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/23-telfair-childrens-art-museum/fd-tcam-22.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/23-telfair-childrens-art-museum/fd-tcam-23.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/23-telfair-childrens-art-museum/fd-tcam-24.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/23-telfair-childrens-art-museum/fd-tcam-25.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/23-telfair-childrens-art-museum/fd-tcam-26.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/23-telfair-childrens-art-museum/fd-tcam-27.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/23-telfair-childrens-art-museum/fd-tcam-28.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/23-telfair-childrens-art-museum/fd-tcam-29.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/23-telfair-childrens-art-museum/fd-tcam-30.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/23-telfair-childrens-art-museum/fd-tcam-31.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/23-telfair-childrens-art-museum/fd-tcam-32.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/23-telfair-childrens-art-museum/fd-tcam-33.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/23-telfair-childrens-art-museum/fd-tcam-34.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/23-telfair-childrens-art-museum/fd-tcam-35.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/23-telfair-childrens-art-museum/fd-tcam-36.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/23-telfair-childrens-art-museum/fd-tcam-37.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/23-telfair-childrens-art-museum/fd-tcam-38.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/23-telfair-childrens-art-museum/fd-tcam-39.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/23-telfair-childrens-art-museum/fd-tcam-40.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/23-telfair-childrens-art-museum/fd-tcam-41.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/23-telfair-childrens-art-museum/fd-tcam-42.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/23-telfair-childrens-art-museum/fd-tcam-43.jpg</image:loc></image:image>
   </url>
   <url>
-    <loc>https://www.jonginwon.com/projects/23-uva-artemis/</loc>
+    <loc>https://jonginwon.com/projects/23-uva-artemis/</loc>
     <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+    <image:image><image:loc>https://jonginwon.com/projects/23-uva-artemis/fd-uva-artemis-01.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/23-uva-artemis/fd-uva-artemis-02.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/23-uva-artemis/fd-uva-artemis-02-2.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/23-uva-artemis/fd-uva-artemis-03.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/23-uva-artemis/fd-uva-artemis-04.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/23-uva-artemis/fd-uva-artemis-05.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/23-uva-artemis/fd-uva-artemis-06.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/23-uva-artemis/fd-uva-artemis-07.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/23-uva-artemis/fd-uva-artemis-08.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/23-uva-artemis/fd-uva-artemis-09.jpg</image:loc></image:image>
   </url>
   <url>
-    <loc>https://www.jonginwon.com/projects/24-frenpark/</loc>
+    <loc>https://jonginwon.com/projects/24-frenpark/</loc>
     <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+    <image:image><image:loc>https://jonginwon.com/projects/24-frenpark/ff-frenpark-01.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/24-frenpark/ff-frenpark-02.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/24-frenpark/ff-frenpark-03.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/24-frenpark/ff-frenpark-04.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/24-frenpark/ff-frenpark-05.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/24-frenpark/ff-frenpark-06.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/24-frenpark/ff-frenpark-07.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/24-frenpark/ff-frenpark-08.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/24-frenpark/ff-frenpark-09.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/24-frenpark/ff-frenpark-10.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/24-frenpark/ff-frenpark-11.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/24-frenpark/ff-frenpark-12.jpg</image:loc></image:image>
   </url>
   <url>
-    <loc>https://www.jonginwon.com/projects/24-uva-bone-marrow-treatment-unit/</loc>
+    <loc>https://jonginwon.com/projects/24-uva-bone-marrow-treatment-unit/</loc>
     <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+    <image:image><image:loc>https://jonginwon.com/projects/24-uva-bone-marrow-treatment-unit/fd-uva-bone-marrow-unit-01.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/24-uva-bone-marrow-treatment-unit/fd-uva-bone-marrow-unit-02.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/24-uva-bone-marrow-treatment-unit/fd-uva-bone-marrow-unit-03.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/24-uva-bone-marrow-treatment-unit/fd-uva-bone-marrow-unit-04.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/24-uva-bone-marrow-treatment-unit/fd-uva-bone-marrow-unit-05.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/24-uva-bone-marrow-treatment-unit/fd-uva-bone-marrow-unit-06.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/24-uva-bone-marrow-treatment-unit/fd-uva-bone-marrow-unit-07.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/24-uva-bone-marrow-treatment-unit/fd-uva-bone-marrow-unit-08.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/24-uva-bone-marrow-treatment-unit/fd-uva-bone-marrow-unit-09.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/24-uva-bone-marrow-treatment-unit/fd-uva-bone-marrow-unit-10.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/24-uva-bone-marrow-treatment-unit/fd-uva-bone-marrow-unit-11.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/24-uva-bone-marrow-treatment-unit/fd-uva-bone-marrow-unit-12.jpg</image:loc></image:image>
   </url>
   <url>
-    <loc>https://www.jonginwon.com/projects/25-telfair-childrens-art-museum-maritime/</loc>
+    <loc>https://jonginwon.com/projects/25-telfair-childrens-art-museum-maritime/</loc>
     <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+    <image:image><image:loc>https://jonginwon.com/projects/25-telfair-childrens-art-museum-maritime/fd-tcam-maritime-00.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/25-telfair-childrens-art-museum-maritime/fd-tcam-maritime-01.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/25-telfair-childrens-art-museum-maritime/fd-tcam-maritime-01-2.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/25-telfair-childrens-art-museum-maritime/fd-tcam-maritime-02.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/25-telfair-childrens-art-museum-maritime/fd-tcam-maritime-03.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/25-telfair-childrens-art-museum-maritime/fd-tcam-maritime-03-2.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/25-telfair-childrens-art-museum-maritime/fd-tcam-maritime-04.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/25-telfair-childrens-art-museum-maritime/fd-tcam-maritime-05.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/25-telfair-childrens-art-museum-maritime/fd-tcam-maritime-06.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/25-telfair-childrens-art-museum-maritime/fd-tcam-maritime-07.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/25-telfair-childrens-art-museum-maritime/fd-tcam-maritime-07-2.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/25-telfair-childrens-art-museum-maritime/fd-tcam-maritime-08.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/25-telfair-childrens-art-museum-maritime/fd-tcam-maritime-09.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/25-telfair-childrens-art-museum-maritime/fd-tcam-maritime-10.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/25-telfair-childrens-art-museum-maritime/fd-tcam-maritime-11.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/25-telfair-childrens-art-museum-maritime/fd-tcam-maritime-12.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/25-telfair-childrens-art-museum-maritime/fd-tcam-maritime-13.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/25-telfair-childrens-art-museum-maritime/fd-tcam-maritime-14.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/25-telfair-childrens-art-museum-maritime/fd-tcam-maritime-15.jpg</image:loc></image:image>
   </url>
   <url>
-    <loc>https://www.jonginwon.com/projects/25-alphavator/</loc>
+    <loc>https://jonginwon.com/projects/25-alphavator/</loc>
     <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+    <image:image><image:loc>https://jonginwon.com/projects/25-alphavator/alphavator-01.png</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/25-alphavator/alphavator-03.png</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/25-alphavator/alphavator-04.png</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/25-alphavator/alphavator-06.png</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/25-alphavator/alphavator-07.png</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/25-alphavator/alphavator-05.png</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/25-alphavator/alphavator-08.png</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/25-alphavator/alphavator-11.png</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/25-alphavator/alphavator-12.png</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/25-alphavator/alphavator-09.png</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/25-alphavator/alphavator-10.png</image:loc></image:image>
   </url>
   <url>
-    <loc>https://www.jonginwon.com/projects/26-threadframe/</loc>
+    <loc>https://jonginwon.com/projects/26-threadframe/</loc>
     <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+    <image:image><image:loc>https://jonginwon.com/projects/26-threadframe/sde-threadframe-001.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/26-threadframe/sde-threadframe-002.gif</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/26-threadframe/sde-threadframe-003.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/26-threadframe/sde-threadframe-004.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/26-threadframe/sde-threadframe-005.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/26-threadframe/sde-threadframe-006.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/26-threadframe/sde-threadframe-007.jpg</image:loc></image:image>
   </url>
 </urlset>
