@@ -2,7 +2,7 @@
 
 **My personal design archive since 2015.**
 
-**Live:** [jonginwon.com](https://www.jonginwon.com) · [iwjong.com](https://www.iwjong.com)
+**Live:** [jonginwon.com](https://jonginwon.com)
 
 ---
 
@@ -116,6 +116,6 @@ jonginwon.com is where those different parts of the practice remain connected.
 
 ## About this repository
 
-This repository contains the source for [jonginwon.com](https://www.jonginwon.com) and [iwjong.com](https://www.iwjong.com).
+This repository contains the source for [jonginwon.com](https://jonginwon.com).
 
 It is the working archive behind a designer-maintained personal portfolio, continuously built and curated since 2015.

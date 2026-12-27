@@ -1,0 +1,8 @@
+# macOS AppleDouble / Finder metadata (common on ExFAT volumes)
+._*
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Serena MCP project cache (not used by the site)
+.serena/

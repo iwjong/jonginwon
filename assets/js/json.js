@@ -2,9 +2,7 @@ jQuery(function() {
   var $index = jQuery('.main-images-container');
   var dataSource = window.homeImageData;
   var batchSize = 18;
-  var homeImageClass = 'home-feed-asset';
   var sentinelClass = 'home-feed-sentinel';
-  var lazyLoader = null;
   var sentinel = null;
   var feedObserver = null;
   var scrollFallbackHandler = null;
@@ -25,53 +23,11 @@ jQuery(function() {
       return shuffleArray(projectImages.slice());
     });
 
-    lazyLoader = createLazyLoader();
     renderNextBatch();
 
     if (hasRemainingImages()) {
       setupLoadMoreObserver();
     }
-  }
-
-  function createLazyLoader() {
-    if (typeof window.LazyLoad === 'function') {
-      return new window.LazyLoad({
-        elements_selector: '.' + homeImageClass + '[data-bg]',
-        threshold: 700,
-        data_bg: 'bg',
-        class_loading: 'lazy-asset-loading',
-        class_loaded: 'lazy-asset-loaded',
-        class_error: 'lazy-asset-error'
-      });
-    }
-
-    return {
-      update: function(elements) {
-        normalizeElements(elements).forEach(function(element) {
-          var imageUrl = element.getAttribute('data-bg');
-          var preloader;
-
-          if (!imageUrl) {
-            return;
-          }
-
-          preloader = new Image();
-          preloader.onload = function() {
-            element.classList.add('image-aspect-item');
-            element.classList.toggle('image-aspect-portrait', preloader.naturalHeight > preloader.naturalWidth);
-            element.classList.toggle('image-aspect-landscape', preloader.naturalHeight <= preloader.naturalWidth);
-            element.dataset.aspectReady = 'true';
-            element.dataset.aspectSource = imageUrl;
-            element.style.backgroundImage = 'url("' + imageUrl + '")';
-            element.classList.add('lazy-asset-loaded');
-          };
-          preloader.onerror = function() {
-            element.classList.add('lazy-asset-error');
-          };
-          preloader.src = imageUrl;
-        });
-      }
-    };
   }
 
   function setupLoadMoreObserver() {
@@ -154,9 +110,7 @@ jQuery(function() {
 
   function renderNextBatch() {
     var nextImages;
-    var wrapper = document.createElement('div');
     var fragment = document.createDocumentFragment();
-    var newElements;
 
     if (isRendering) {
       return;
@@ -170,21 +124,14 @@ jQuery(function() {
     }
 
     isRendering = true;
-    wrapper.innerHTML = buildBatchMarkup(nextImages);
-    newElements = normalizeElements(wrapper.querySelectorAll('.' + homeImageClass));
-
-    while (wrapper.firstChild) {
-      fragment.appendChild(wrapper.firstChild);
-    }
+    nextImages.forEach(function(data, index) {
+      fragment.appendChild(buildImage(data, !sentinel && index === 0));
+    });
 
     if (sentinel) {
       $index[0].insertBefore(fragment, sentinel);
     } else {
       $index[0].appendChild(fragment);
-    }
-
-    if (lazyLoader) {
-      lazyLoader.update(newElements);
     }
 
     isRendering = false;
@@ -228,26 +175,30 @@ jQuery(function() {
     return projectQueues.some(hasImages);
   }
 
-  function buildBatchMarkup(images) {
-    var markup = '';
-    var index;
+  function buildImage(imageData, isFirst) {
+    var wrapper = document.createElement('div');
+    var link = document.createElement('a');
+    var image = document.createElement('img');
+    var projectName = imageData.title || imageData.link.replace(/^projects\/\d+-|\/$/g, '').replace(/-/g, ' ');
 
-    for (index = 0; index < images.length; index += 1) {
-      markup += buildImageMarkup(images[index]);
-    }
-
-    return markup;
-  }
-
-  function buildImageMarkup(imageData) {
-    var anchorClass = 'section-images-item ' + homeImageClass;
-    var projectName = imageData.title || imageData.link.replace(/^projects\/\d+-|\/index\.html$/g, '').replace(/-/g, ' ');
-
-    return [
-      "<div class='section-images-item-container'>",
-      "<a class='" + anchorClass + "' href='" + escapeAttribute(imageData.link) + "' aria-label='View " + escapeAttribute(projectName) + "' data-bg='" + escapeAttribute(imageData.image) + "'></a>",
-      '</div>'
-    ].join('');
+    wrapper.className = 'section-images-item-container';
+    link.className = 'section-images-item home-feed-asset';
+    link.href = imageData.link;
+    link.setAttribute('aria-label', projectName);
+    image.className = 'artwork';
+    image.alt = projectName;
+    image.loading = isFirst ? 'eager' : 'lazy';
+    image.onload = function() {
+      link.classList.toggle('image-aspect-portrait', image.naturalHeight > image.naturalWidth);
+      link.classList.add('lazy-asset-loaded');
+    };
+    image.onerror = function() {
+      link.classList.add('lazy-asset-error');
+    };
+    image.src = imageData.image;
+    link.appendChild(image);
+    wrapper.appendChild(link);
+    return wrapper;
   }
 
   function shuffleArray(arr) {
@@ -263,18 +214,6 @@ jQuery(function() {
     }
 
     return arr;
-  }
-
-  function normalizeElements(elements) {
-    if (!elements) {
-      return [];
-    }
-
-    if (elements.nodeType === 1) {
-      return [elements];
-    }
-
-    return Array.prototype.slice.call(elements);
   }
 
   function getFeedScrollTarget() {
@@ -312,12 +251,4 @@ jQuery(function() {
     return sentinelRect.top - window.innerHeight < 900;
   }
 
-  function escapeAttribute(value) {
-    return String(value || '')
-      .replace(/&/g, '&amp;')
-      .replace(/"/g, '&quot;')
-      .replace(/'/g, '&#39;')
-      .replace(/</g, '&lt;')
-      .replace(/>/g, '&gt;');
-  }
 });
