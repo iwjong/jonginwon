@@ -241,11 +241,11 @@ jQuery(function() {
 
   function buildImageMarkup(imageData) {
     var anchorClass = 'section-images-item ' + homeImageClass;
-    var projectName = imageData.title || imageData.link.replace(/^projects\/\d+-|\/index\.html$/g, '').replace(/-/g, ' ');
+    var projectName = imageData.title || imageData.link.replace(/^projects\/\d+-|\/$/g, '').replace(/-/g, ' ');
 
     return [
       "<div class='section-images-item-container'>",
-      "<a class='" + anchorClass + "' href='" + escapeAttribute(imageData.link) + "' aria-label='View " + escapeAttribute(projectName) + "' data-bg='" + escapeAttribute(imageData.image) + "'></a>",
+      "<a class='" + anchorClass + "' href='" + escapeAttribute(imageData.link) + "' aria-label='" + escapeAttribute(projectName) + "' data-bg='" + escapeAttribute(imageData.image) + "'><span class='visually-hidden'>" + escapeAttribute(projectName) + "</span></a>",
       '</div>'
     ].join('');
   }

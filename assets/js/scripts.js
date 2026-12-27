@@ -62,7 +62,7 @@ jQuery(document).ready(function(){
       return;
     }
 
-    fallbackUrl = $backLink.attr('data-about-back-default-href') || '../projects/23-telfair-childrens-art-museum/index.html';
+    fallbackUrl = $backLink.attr('data-about-back-default-href') || '../projects/23-telfair-childrens-art-museum/';
     fallbackLabel = $backLink.attr('data-about-back-default-label') || 'Telfair Children\'s Art Museum';
 
     try {

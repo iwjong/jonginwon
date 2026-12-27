@@ -2357,6 +2357,48 @@ body.body-about .nav-menu-link-text {
   }
 }
 
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+.home-project-index.visually-hidden:focus-within {
+  position: static;
+  width: auto;
+  height: auto;
+  margin: 0;
+  padding: 5.5rem 1.25rem 1.25rem;
+  overflow: visible;
+  clip: auto;
+  white-space: normal;
+}
+
+.home-project-index.visually-hidden:focus-within a {
+  text-decoration: underline;
+}
+
+.home-project-index.visually-hidden:focus-within a:focus-visible {
+  outline: 2px solid #000;
+  outline-offset: 2px;
+}
+
+.home-project-index-noscript {
+  padding: 5.5rem 1.25rem 2rem;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.home-project-index-noscript a {
+  text-decoration: underline;
+}
+
 /* Match the catalogue gutters, keeping every home frame at 4:5. */
 body.body-images {
   --grid-columns: 2;
