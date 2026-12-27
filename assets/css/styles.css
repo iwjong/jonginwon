@@ -2035,6 +2035,22 @@ body.body-main .main-project-text-container {
   padding-top: var(--detail-paragraph-space);
 }
 
+.section-about-text-container .link-underline {
+  white-space: nowrap;
+  text-decoration: underline 1px;
+  text-underline-offset: .15em;
+}
+
+.section-about-text-container .link-underline::after {
+  content: none;
+}
+
+.about-profile-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .5em min(1.25em, 5%);
+}
+
 .section-about-text-container p + p,
 .main-project-text-container p + p {
   margin-top: var(--detail-paragraph-space);
