@@ -54,10 +54,10 @@
     <image:image><image:loc>https://jonginwon.com/projects/05-standby-screen/ss-standby-screen-03.jpg</image:loc></image:image>
     <image:image><image:loc>https://jonginwon.com/projects/05-standby-screen/ss-standby-screen-04.jpg</image:loc></image:image>
     <image:image><image:loc>https://jonginwon.com/projects/05-standby-screen/ss-standby-screen-05.jpg</image:loc></image:image>
-    <image:image><image:loc>https://jonginwon.com/projects/05-standby-screen/idle04.webp</image:loc></image:image>
-    <image:image><image:loc>https://jonginwon.com/projects/05-standby-screen/idle05.webp</image:loc></image:image>
-    <image:image><image:loc>https://jonginwon.com/projects/05-standby-screen/idle06.webp</image:loc></image:image>
-    <image:image><image:loc>https://jonginwon.com/projects/05-standby-screen/idle07.webp</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/05-standby-screen/idle04.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/05-standby-screen/idle05.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/05-standby-screen/idle06.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/05-standby-screen/idle07.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://jonginwon.com/projects/06-joy/</loc>
@@ -68,9 +68,9 @@
     <image:image><image:loc>https://jonginwon.com/projects/06-joy/ss-joy-02.jpg</image:loc></image:image>
     <image:image><image:loc>https://jonginwon.com/projects/06-joy/ss-joy-03.jpg</image:loc></image:image>
     <image:image><image:loc>https://jonginwon.com/projects/06-joy/ss-joy-03-2.jpg</image:loc></image:image>
-    <image:image><image:loc>https://jonginwon.com/projects/06-joy/ss-joy-03-3.webp</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/06-joy/ss-joy-03-3.jpg</image:loc></image:image>
     <image:image><image:loc>https://jonginwon.com/projects/06-joy/ss-joy-04.jpg</image:loc></image:image>
-    <image:image><image:loc>https://jonginwon.com/projects/06-joy/ss-joy-06.webp</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/06-joy/ss-joy-06.jpg</image:loc></image:image>
     <image:image><image:loc>https://jonginwon.com/projects/06-joy/ss-joy-05.jpg</image:loc></image:image>
   </url>
   <url>
@@ -83,7 +83,7 @@
     <image:image><image:loc>https://jonginwon.com/projects/06-livingworld/ss-living-world-03.jpg</image:loc></image:image>
     <image:image><image:loc>https://jonginwon.com/projects/06-livingworld/ss-living-world-04.jpg</image:loc></image:image>
     <image:image><image:loc>https://jonginwon.com/projects/06-livingworld/ss-living-world-05.jpg</image:loc></image:image>
-    <image:image><image:loc>https://jonginwon.com/projects/06-livingworld/ss-living-world-06.webp</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/06-livingworld/ss-living-world-06.jpg</image:loc></image:image>
     <image:image><image:loc>https://jonginwon.com/projects/06-livingworld/ss-living-world-07.jpg</image:loc></image:image>
   </url>
   <url>
@@ -118,8 +118,8 @@
     <image:image><image:loc>https://jonginwon.com/projects/08-multimedia-devices/ss-multimedia-devices-06.jpg</image:loc></image:image>
     <image:image><image:loc>https://jonginwon.com/projects/08-multimedia-devices/ss-multimedia-devices-07.jpg</image:loc></image:image>
     <image:image><image:loc>https://jonginwon.com/projects/08-multimedia-devices/ss-multimedia-devices-08.jpg</image:loc></image:image>
-    <image:image><image:loc>https://jonginwon.com/projects/08-multimedia-devices/ss-multimedia-devices-09.webp</image:loc></image:image>
-    <image:image><image:loc>https://jonginwon.com/projects/08-multimedia-devices/ss-multimedia-devices-10.webp</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/08-multimedia-devices/ss-multimedia-devices-09.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/08-multimedia-devices/ss-multimedia-devices-10.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://jonginwon.com/projects/08-touchwiz/</loc>
@@ -136,7 +136,7 @@
     <image:image><image:loc>https://jonginwon.com/projects/08-touchwiz/ss-touchwiz-08.jpg</image:loc></image:image>
     <image:image><image:loc>https://jonginwon.com/projects/08-touchwiz/ss-touchwiz-08-2.jpg</image:loc></image:image>
     <image:image><image:loc>https://jonginwon.com/projects/08-touchwiz/ss-touchwiz-10-2.jpg</image:loc></image:image>
-    <image:image><image:loc>https://jonginwon.com/projects/08-touchwiz/ss-touchwiz-09.webp</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/08-touchwiz/ss-touchwiz-09.jpg</image:loc></image:image>
     <image:image><image:loc>https://jonginwon.com/projects/08-touchwiz/ss-touchwiz-10.jpg</image:loc></image:image>
   </url>
   <url>
@@ -203,14 +203,14 @@
     <image:image><image:loc>https://jonginwon.com/projects/13-galaxy-camera/ss-galaxy-camera-05.jpg</image:loc></image:image>
     <image:image><image:loc>https://jonginwon.com/projects/13-galaxy-camera/ss-galaxy-camera-06.jpg</image:loc></image:image>
     <image:image><image:loc>https://jonginwon.com/projects/13-galaxy-camera/ss-galaxy-camera-07.jpg</image:loc></image:image>
-    <image:image><image:loc>https://jonginwon.com/projects/13-galaxy-camera/ss-galaxy-camera-08.webp</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/13-galaxy-camera/ss-galaxy-camera-08.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://jonginwon.com/projects/16-air-harp/</loc>
     <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
-    <image:image><image:loc>https://jonginwon.com/projects/16-air-harp/mfa-air-harp-00.webp</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/16-air-harp/mfa-air-harp-00.jpg</image:loc></image:image>
     <image:image><image:loc>https://jonginwon.com/projects/16-air-harp/mfa-air-harp-01.jpg</image:loc></image:image>
     <image:image><image:loc>https://jonginwon.com/projects/16-air-harp/mfa-air-harp-02.jpg</image:loc></image:image>
     <image:image><image:loc>https://jonginwon.com/projects/16-air-harp/mfa-air-harp-03.jpg</image:loc></image:image>
@@ -373,7 +373,7 @@
     <image:image><image:loc>https://jonginwon.com/projects/19-nouclair/fd-nouclair-09-6.jpg</image:loc></image:image>
     <image:image><image:loc>https://jonginwon.com/projects/19-nouclair/fd-nouclair-10.jpg</image:loc></image:image>
     <image:image><image:loc>https://jonginwon.com/projects/19-nouclair/fd-nouclair-11.jpg</image:loc></image:image>
-    <image:image><image:loc>https://jonginwon.com/projects/19-nouclair/fd-nouclair-12.webp</image:loc></image:image>
+    <image:image><image:loc>https://jonginwon.com/projects/19-nouclair/fd-nouclair-12.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://jonginwon.com/projects/19-savannah-coffee-roasters/</loc>

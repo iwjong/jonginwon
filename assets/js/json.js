@@ -178,7 +178,10 @@ jQuery(function() {
   function buildImage(imageData, isFirst) {
     var wrapper = document.createElement('div');
     var link = document.createElement('a');
-    var image = document.createElement('img');
+    var isVideo = /\.mp4$/.test(imageData.image);
+    var image = document.createElement(isVideo ? 'video' : 'img');
+    // A video's poster sizes and reveals its tile, so the tile holds up when autoplay is refused.
+    var still = isVideo ? new Image() : image;
     var projectName = imageData.title || imageData.link.replace(/^projects\/\d+-|\/$/g, '').replace(/-/g, ' ');
 
     wrapper.className = 'section-images-item-container';
@@ -186,16 +189,27 @@ jQuery(function() {
     link.href = imageData.link;
     link.setAttribute('aria-label', projectName);
     image.className = 'artwork';
-    image.alt = projectName;
-    image.loading = isFirst ? 'eager' : 'lazy';
-    image.onload = function() {
-      link.classList.toggle('image-aspect-portrait', image.naturalHeight > image.naturalWidth);
+    still.onload = function() {
+      link.classList.toggle('image-aspect-portrait', still.naturalHeight > still.naturalWidth);
       link.classList.add('lazy-asset-loaded');
     };
-    image.onerror = function() {
+    still.onerror = function() {
       link.classList.add('lazy-asset-error');
     };
-    image.src = imageData.image;
+
+    if (isVideo) {
+      image.setAttribute('aria-label', projectName);
+      image.setAttribute('playsinline', '');
+      image.loop = true;
+      image.preload = 'none';
+      image.poster = still.src = imageData.image.replace(/mp4$/, 'jpg');
+      image.src = imageData.image;
+      _playWhenVisible(image);
+    } else {
+      image.alt = projectName;
+      image.loading = isFirst ? 'eager' : 'lazy';
+      image.src = imageData.image;
+    }
     link.appendChild(image);
     wrapper.appendChild(link);
     return wrapper;

@@ -1010,7 +1010,7 @@
                 "title": "Blood Pressure Health Innovation"
             }],
             [{
-                "image": "projects/16-air-harp/mfa-air-harp-00.webp",
+                "image": "projects/16-air-harp/mfa-air-harp-00.mp4",
                 "link": "projects/16-air-harp/",
                 "title": "Air Harp"
             }, {
@@ -1043,7 +1043,7 @@
                 "link": "projects/13-galaxy-camera/",
                 "title": "Samsung Galaxy Camera"
             }, {
-                "image": "projects/13-galaxy-camera/ss-galaxy-camera-08.webp",
+                "image": "projects/13-galaxy-camera/ss-galaxy-camera-08.mp4",
                 "link": "projects/13-galaxy-camera/",
                 "title": "Samsung Galaxy Camera"
             }],
@@ -1167,7 +1167,7 @@
                 "link": "projects/08-touchwiz/",
                 "title": "Samsung Touchwiz"
             }, {
-                "image": "projects/08-touchwiz/ss-touchwiz-09.webp",
+                "image": "projects/08-touchwiz/ss-touchwiz-09.mp4",
                 "link": "projects/08-touchwiz/",
                 "title": "Samsung Touchwiz"
             }, {
@@ -1250,7 +1250,7 @@
                 "link": "projects/06-livingworld/",
                 "title": "Samsung Living World"
             }, {
-                "image": "projects/06-livingworld/ss-living-world-06.webp",
+                "image": "projects/06-livingworld/ss-living-world-06.mp4",
                 "link": "projects/06-livingworld/",
                 "title": "Samsung Living World"
             }, {
@@ -1267,11 +1267,11 @@
                 "link": "projects/06-joy/",
                 "title": "Samsung Joy"
             }, {
-                "image": "projects/06-joy/ss-joy-03-3.webp",
+                "image": "projects/06-joy/ss-joy-03-3.mp4",
                 "link": "projects/06-joy/",
                 "title": "Samsung Joy"
             }, {
-                "image": "projects/06-joy/ss-joy-06.webp",
+                "image": "projects/06-joy/ss-joy-06.mp4",
                 "link": "projects/06-joy/",
                 "title": "Samsung Joy"
             }],
@@ -1284,19 +1284,19 @@
                 "link": "projects/05-standby-screen/",
                 "title": "Samsung Standby Screen"
             }, {
-                "image": "projects/05-standby-screen/idle04.webp",
+                "image": "projects/05-standby-screen/idle04.mp4",
                 "link": "projects/05-standby-screen/",
                 "title": "Samsung Standby Screen"
             }, {
-                "image": "projects/05-standby-screen/idle05.webp",
+                "image": "projects/05-standby-screen/idle05.mp4",
                 "link": "projects/05-standby-screen/",
                 "title": "Samsung Standby Screen"
             }, {
-                "image": "projects/05-standby-screen/idle06.webp",
+                "image": "projects/05-standby-screen/idle06.mp4",
                 "link": "projects/05-standby-screen/",
                 "title": "Samsung Standby Screen"
             }, {
-                "image": "projects/05-standby-screen/idle07.webp",
+                "image": "projects/05-standby-screen/idle07.mp4",
                 "link": "projects/05-standby-screen/",
                 "title": "Samsung Standby Screen"
             }],

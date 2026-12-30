@@ -113,7 +113,7 @@ jQuery(document).ready(function(){
     galleryItems = [];
 
     getProjectImages().each(function() {
-      var image = this.querySelector('img');
+      var image = this.querySelector('.artwork');
 
       if (image) {
         galleryItems.push({
@@ -174,12 +174,24 @@ jQuery(document).ready(function(){
 
   function setSlide($slide, index, action) {
     var item = galleryItems[index];
+    var isVideo = item.image.tagName === 'VIDEO';
+    var $artwork = $slide.children('.artwork');
+
+    // Animations are videos, so the slide element has to match its item.
+    if ($artwork.is('video') !== isVideo) {
+      $artwork = jQuery(isVideo ? '<video class="artwork" autoplay loop muted playsinline></video>' : '<img class="artwork" alt="" draggable="false">').replaceAll($artwork);
+    }
+
     // Only load the current image and its neighbors, even on long project pages.
     $slide
       .toggleClass('image-aspect-portrait', item.element.classList.contains('image-aspect-portrait'))
       .attr('data-index', index)
-      .attr('aria-label', action + ', image ' + (index + 1) + ' of ' + galleryItems.length + ': ' + item.image.alt);
-    $slide.children('.artwork').attr('src', item.image.src);
+      .attr('aria-label', action + ', image ' + (index + 1) + ' of ' + galleryItems.length + ': ' + getArtworkLabel(item.image));
+    $artwork.attr({ src: item.image.src, poster: item.image.poster || null });
+  }
+
+  function getArtworkLabel(artwork) {
+    return artwork.alt || artwork.getAttribute('aria-label') || '';
   }
 
   function renderSlide(index) {
@@ -239,6 +251,9 @@ jQuery(document).ready(function(){
     $mainProjectContainer.removeClass('main-project-container-hidden');
     $mainProjectContainer.add('.nav-container-images').removeAttr('inert');
     $slidesContainer.css('display', 'none');
+    $slidesContainer.find('video').each(function() {
+      this.pause();
+    });
 
     if ($exitImage.length) {
       $exitImage[0].focus({ preventScroll: true });
@@ -302,7 +317,7 @@ jQuery(document).ready(function(){
     tabindex: '0',
     'aria-haspopup': 'dialog',
     'aria-label': function() {
-      return 'Open gallery: ' + this.querySelector('img').alt;
+      return 'Open gallery: ' + getArtworkLabel(this.querySelector('.artwork'));
     }
   }).on('click', function() {
     openGallery(this);
@@ -418,7 +433,44 @@ jQuery(document).ready(function(){
     rememberLastProjectPage();
   });
   initFooterMeta();
+  jQuery('.main-project-img-item video').each(function() {
+    _playWhenVisible(this);
+  });
 });
+
+// Animations are videos: load and play them only while they are on screen.
+var _videoObserver = 'IntersectionObserver' in window ? new IntersectionObserver(function(entries) {
+  entries.forEach(function(entry) {
+    if (entry.isIntersecting) {
+      _playVideo(entry.target);
+    } else {
+      entry.target.pause();
+    }
+  });
+}, { rootMargin: '200px 0px' }) : null;
+
+function _playVideo(video) {
+  var playing = video.play();
+
+  if (playing) {
+    playing.catch(function(error) {
+      // Autoplay can be refused (iOS Low Power Mode). The poster stays; outside links, offer controls.
+      if (error.name === 'NotAllowedError' && !video.closest('a')) {
+        video.controls = true;
+      }
+    });
+  }
+}
+
+function _playWhenVisible(video) {
+  video.muted = true;
+
+  if (_videoObserver) {
+    _videoObserver.observe(video);
+  } else {
+    _playVideo(video);
+  }
+}
 
 function _checkSize(){
   var mobileTest = jQuery(".mobile-test").css("text-align")
