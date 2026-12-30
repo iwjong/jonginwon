@@ -113,11 +113,3 @@ Although the medium changes, the underlying question is usually the same:
 That question has connected much of my work over the years, from screens and interfaces to sensors, spatial media, architecture, and built environments.
 
 jonginwon.com is where those different parts of the practice remain connected.
-
----
-
-## About this repository
-
-This repository contains the source for [jonginwon.com](https://jonginwon.com).
-
-It is the working archive behind a designer-maintained personal portfolio, continuously built and curated since 2015.
