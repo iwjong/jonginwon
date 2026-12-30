@@ -1,8 +1,10 @@
 # jonginwon.com
 
-**My personal design archive since 2015.**
+**jonginwon.com is an archive of my design work from 1996 to the present.
+It covers thirty years of projects, from early craft and interface design
+through mobile UI, interactive installations, and real-time motion systems.**
 
-**Live:** [jonginwon.com](https://jonginwon.com)
+[jonginwon.com](https://jonginwon.com)
 
 ---
 
