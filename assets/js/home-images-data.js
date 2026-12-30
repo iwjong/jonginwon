@@ -17,47 +17,47 @@
                 "title": "Threadframe",
             }],
             [{
-                "image": "projects/25-alphavator/alphavator-01.png",
+                "image": "projects/25-alphavator/alphavator-01.webp",
                 "link": "projects/25-alphavator/",
                 "title": "Alphavator",
             }, {
-                "image": "projects/25-alphavator/alphavator-03.png",
+                "image": "projects/25-alphavator/alphavator-03.webp",
                 "link": "projects/25-alphavator/",
                 "title": "Alphavator",
             }, {
-                "image": "projects/25-alphavator/alphavator-04.png",
+                "image": "projects/25-alphavator/alphavator-04.webp",
                 "link": "projects/25-alphavator/",
                 "title": "Alphavator",
             }, {
-                "image": "projects/25-alphavator/alphavator-05.png",
+                "image": "projects/25-alphavator/alphavator-05.webp",
                 "link": "projects/25-alphavator/",
                 "title": "Alphavator",
             }, {
-                "image": "projects/25-alphavator/alphavator-06.png",
+                "image": "projects/25-alphavator/alphavator-06.webp",
                 "link": "projects/25-alphavator/",
                 "title": "Alphavator",
             }, {
-                "image": "projects/25-alphavator/alphavator-07.png",
+                "image": "projects/25-alphavator/alphavator-07.webp",
                 "link": "projects/25-alphavator/",
                 "title": "Alphavator",
             }, {
-                "image": "projects/25-alphavator/alphavator-08.png",
+                "image": "projects/25-alphavator/alphavator-08.webp",
                 "link": "projects/25-alphavator/",
                 "title": "Alphavator",
             }, {
-                "image": "projects/25-alphavator/alphavator-09.png",
+                "image": "projects/25-alphavator/alphavator-09.webp",
                 "link": "projects/25-alphavator/",
                 "title": "Alphavator",
             }, {
-                "image": "projects/25-alphavator/alphavator-10.png",
+                "image": "projects/25-alphavator/alphavator-10.webp",
                 "link": "projects/25-alphavator/",
                 "title": "Alphavator",
             }, {
-                "image": "projects/25-alphavator/alphavator-11.png",
+                "image": "projects/25-alphavator/alphavator-11.webp",
                 "link": "projects/25-alphavator/",
                 "title": "Alphavator",
             }, {
-                "image": "projects/25-alphavator/alphavator-12.png",
+                "image": "projects/25-alphavator/alphavator-12.webp",
                 "link": "projects/25-alphavator/",
                 "title": "Alphavator",
             }],
@@ -1010,7 +1010,7 @@
                 "title": "Blood Pressure Health Innovation"
             }],
             [{
-                "image": "projects/16-air-harp/mfa-air-harp-00.gif",
+                "image": "projects/16-air-harp/mfa-air-harp-00.webp",
                 "link": "projects/16-air-harp/",
                 "title": "Air Harp"
             }, {
@@ -1043,7 +1043,7 @@
                 "link": "projects/13-galaxy-camera/",
                 "title": "Samsung Galaxy Camera"
             }, {
-                "image": "projects/13-galaxy-camera/ss-galaxy-camera-08.gif",
+                "image": "projects/13-galaxy-camera/ss-galaxy-camera-08.webp",
                 "link": "projects/13-galaxy-camera/",
                 "title": "Samsung Galaxy Camera"
             }],
@@ -1167,7 +1167,7 @@
                 "link": "projects/08-touchwiz/",
                 "title": "Samsung Touchwiz"
             }, {
-                "image": "projects/08-touchwiz/ss-touchwiz-09.gif",
+                "image": "projects/08-touchwiz/ss-touchwiz-09.webp",
                 "link": "projects/08-touchwiz/",
                 "title": "Samsung Touchwiz"
             }, {
@@ -1250,7 +1250,7 @@
                 "link": "projects/06-livingworld/",
                 "title": "Samsung Living World"
             }, {
-                "image": "projects/06-livingworld/ss-living-world-06.gif",
+                "image": "projects/06-livingworld/ss-living-world-06.webp",
                 "link": "projects/06-livingworld/",
                 "title": "Samsung Living World"
             }, {
@@ -1267,11 +1267,11 @@
                 "link": "projects/06-joy/",
                 "title": "Samsung Joy"
             }, {
-                "image": "projects/06-joy/ss-joy-03-3.gif",
+                "image": "projects/06-joy/ss-joy-03-3.webp",
                 "link": "projects/06-joy/",
                 "title": "Samsung Joy"
             }, {
-                "image": "projects/06-joy/ss-joy-06.gif",
+                "image": "projects/06-joy/ss-joy-06.webp",
                 "link": "projects/06-joy/",
                 "title": "Samsung Joy"
             }],
@@ -1284,19 +1284,19 @@
                 "link": "projects/05-standby-screen/",
                 "title": "Samsung Standby Screen"
             }, {
-                "image": "projects/05-standby-screen/idle04.gif",
+                "image": "projects/05-standby-screen/idle04.webp",
                 "link": "projects/05-standby-screen/",
                 "title": "Samsung Standby Screen"
             }, {
-                "image": "projects/05-standby-screen/idle05.gif",
+                "image": "projects/05-standby-screen/idle05.webp",
                 "link": "projects/05-standby-screen/",
                 "title": "Samsung Standby Screen"
             }, {
-                "image": "projects/05-standby-screen/idle06.gif",
+                "image": "projects/05-standby-screen/idle06.webp",
                 "link": "projects/05-standby-screen/",
                 "title": "Samsung Standby Screen"
             }, {
-                "image": "projects/05-standby-screen/idle07.gif",
+                "image": "projects/05-standby-screen/idle07.webp",
                 "link": "projects/05-standby-screen/",
                 "title": "Samsung Standby Screen"
             }],

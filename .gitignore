@@ -1,8 +1,14 @@
-# macOS AppleDouble / Finder metadata (common on ExFAT volumes)
-._*
+# macOS
 .DS_Store
+._*
 .AppleDouble
 .LSOverride
 
-# Serena MCP project cache (not used by the site)
+# Local editor and assistant settings
+.claude/
+.cursor/
 .serena/
+.vscode/
+.idea/
+AGENTS.md
+CLAUDE.md
